@@ -1205,4 +1205,33 @@ https://github.com/mirrorkeydev/PythonScripts/blob/master/Appstract/drawablexml/
 	<item drawable="viu" />
 	<item drawable="wellsfargo" />
 	<item drawable="workday" />
+
+	<!-- Custom missing app icons -->
+	<item drawable="antigravity" />
+	<item drawable="baroda_gurukul" />
+	<item drawable="bitchord" />
+	<item drawable="bob_world" />
+	<item drawable="bob_world_digital_rupee" />
+	<item drawable="boi_mobile" />
+	<item drawable="cloudstream" />
+	<item drawable="coindcx" />
+	<item drawable="coloros_translate" />
+	<item drawable="gymmane" />
+	<item drawable="haseebflix" />
+	<item drawable="hello_bpcl" />
+	<item drawable="hobi" />
+	<item drawable="instamart" />
+	<item drawable="kotoba" />
+	<item drawable="mind_pilot" />
+	<item drawable="monument_valley_3" />
+	<item drawable="mpvflux" />
+	<item drawable="my_bharat_jobs" />
+	<item drawable="orion_store" />
+	<item drawable="osee" />
+	<item drawable="ownly" />
+	<item drawable="readest" />
+	<item drawable="tessera" />
+	<item drawable="toing" />
+	<item drawable="triumph_india" />
+	<item drawable="water_sort" />
 </resources>
