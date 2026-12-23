@@ -1,78 +1,65 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Abstractum Signature Palette -->
+    <color name="colorPrimary">#171923</color>
+    <color name="colorPrimaryDark">#0E1015</color>
+    <color name="colorAccent">#5B4CE0</color>
 
-    <color name="colorPrimary">#B4B4B4</color>
-    <color name="colorPrimaryDark">#5C5C5C</color>
-    <color name="colorAccent">#94E4C8</color>
+    <color name="darkColorPrimary">#171923</color>
+    <color name="darkColorPrimaryDark">#0B0C11</color>
+    <color name="darkColorAccent">#9B8AFF</color>
 
-    <color name="darkColorPrimary">#585858</color>
-    <color name="darkColorPrimaryDark">#161616</color>
-    <color name="darkColorAccent">#77D1C1</color>
+    <color name="shortcutIconBackground">#5B4CE0</color>
+    <color name="shortcutIconForeground">#FFFFFF</color>
 
-    <!-- Shortcut Icon -->
-    <color name="shortcutIconBackground">#1A73E9</color>
-    <color name="shortcutIconForeground">#FFF</color>
+    <color name="navigationBar">#F6F7FB</color>
+    <color name="navigationBarDark">#0E1015</color>
 
-    <!-- Navigation Bar
-    * Must be solid color, no alpha -->
-    <color name="navigationBar">#E2E2E2</color>
-    <color name="navigationBarDark">#333333</color>
+    <color name="splashColor">#11121A</color>
 
-    <!-- Splash Screen -->
-    <color name="splashColor">#F0F0F0</color>
-
-    <!-- Navigation View -->
     <color name="navigationViewHeaderBackground">#00FFFFFF</color>
     <color name="navigationViewHeaderBackgroundDark">#00FFFFFF</color>
     <color name="navigationViewTitle">#FFFFFF</color>
-    <color name="navigationViewTitleBack">#33000000</color>
+    <color name="navigationViewTitleBack">#44000000</color>
 
-    <color name="navigationViewText">#484848</color>
-    <color name="navigationViewTextDark">#DDFFFFFF</color>
-    <color name="navigationViewTextSelected">#0F0F0F</color>
-    <color name="navigationViewTextSelectedDark">@color/colorAccent</color>
-    <color name="navigationViewSelectedBackground">#00000000</color>
-    <color name="navigationViewSelectedBackgroundDark">#00000000</color>
+    <color name="navigationViewText">#2C3040</color>
+    <color name="navigationViewTextDark">#E8EAF4</color>
+    <color name="navigationViewTextSelected">#5B4CE0</color>
+    <color name="navigationViewTextSelectedDark">#9B8AFF</color>
+    <color name="navigationViewSelectedBackground">#1A5B4CE0</color>
+    <color name="navigationViewSelectedBackgroundDark">#289B8AFF</color>
 
-    <!-- Swipe Refresh -->
-    <color name="swipeRefresh">#23BEA5</color>
+    <color name="swipeRefresh">#70DD96</color>
 
-    <!-- Toolbar -->
-    <color name="toolbarIcon">#FFF</color>
-    <color name="toolbarIconDark">#FFFFFFFF</color>
+    <color name="toolbarIcon">#FFFFFF</color>
+    <color name="toolbarIconDark">#F4F5FB</color>
 
-    <!-- Tab -->
-    <color name="tabIndicator">#FFF</color>
-    <color name="tabIndicatorDark">@color/colorAccent</color>
-    <color name="tabText">#32FFFFFF</color>
-    <color name="tabTextDark">@color/tabText</color>
-    <color name="tabTextSelected">#FFF</color>
-    <color name="tabTextSelectedDark">@color/colorAccent</color>
+    <color name="tabIndicator">#9B8AFF</color>
+    <color name="tabIndicatorDark">#9B8AFF</color>
+    <color name="tabText">#99FFFFFF</color>
+    <color name="tabTextDark">#88A0A8C8</color>
+    <color name="tabTextSelected">#FFFFFF</color>
+    <color name="tabTextSelectedDark">#FFFFFF</color>
 
-    <!-- Card -->
     <color name="cardBackground">#FFFFFF</color>
-    <color name="cardBackgroundDark">#2C2C2C</color>
-    <color name="cardStroke">#11000000</color>
-    <color name="cardStrokeDark">#11000000</color>
+    <color name="cardBackgroundDark">#171923</color>
+    <color name="cardStroke">#E5E7F0</color>
+    <color name="cardStrokeDark">#262938</color>
 
-    <!-- Ripple -->
-    <color name="rippleColor">@color/navigationViewTextSelected</color>
-    <color name="rippleColorDark">@color/rippleColor</color>
-    <color name="rippleAccent">@color/colorAccent</color>
-    <color name="rippleAccentDark">@color/rippleAccent</color>
+    <color name="rippleColor">#5B4CE0</color>
+    <color name="rippleColorDark">#9B8AFF</color>
+    <color name="rippleAccent">#70DD96</color>
+    <color name="rippleAccentDark">#70DD96</color>
 
-    <!-- Attributes -->
-    <color name="mainBackground">#FAFAFA</color>
-    <color name="mainBackgroundDark">#000000</color>
-    <color name="primaryText">#484848</color>
-    <color name="primaryTextDark">#EEFFFFFF</color>
-    <color name="secondaryText">#777777</color>
-    <color name="secondaryTextDark">#99FFFFFF</color>
-    <color name="dividerList">#EEEEEE</color>
-    <color name="dividerListDark">#22FFFFFF</color>
+    <color name="mainBackground">#F6F7FB</color>
+    <color name="mainBackgroundDark">#0E1015</color>
+    <color name="primaryText">#1A1D29</color>
+    <color name="primaryTextDark">#F4F5FB</color>
+    <color name="secondaryText">#636982</color>
+    <color name="secondaryTextDark">#9AA1BC</color>
+    <color name="dividerList">#E8EAF2</color>
+    <color name="dividerListDark">#232635</color>
 
-    <!-- Wallpaper Preview -->
-    <color name="wallpaperStatusBar">@color/wallpaperToolbar</color>
+    <color name="wallpaperStatusBar">#66000000</color>
     <color name="wallpaperToolbar">#66000000</color>
-
 </resources>

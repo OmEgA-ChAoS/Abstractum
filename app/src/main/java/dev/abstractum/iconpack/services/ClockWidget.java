@@ -1,4 +1,4 @@
-package dev.appstract.iconpack.services;
+package dev.abstractum.iconpack.services;
 
 import candybar.lib.services.CandyBarWidgetService;
 

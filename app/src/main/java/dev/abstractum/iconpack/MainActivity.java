@@ -1,4 +1,4 @@
-package dev.appstract.iconpack;
+package dev.abstractum.iconpack;
 
 import androidx.annotation.NonNull;
 

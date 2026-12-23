@@ -3,31 +3,23 @@ plugins {
 }
 
 android {
-    namespace = "dev.appstract.iconpack"
+    namespace = "dev.abstractum.iconpack"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "dev.appstract.iconpack"
+        applicationId = "dev.abstractum.iconpack"
         minSdk = 21
         targetSdk = 36
-        versionCode = 8
-        versionName = "5.0.8-custom"
-        // Keep app/src/main/res/xml/themeinfo.xml in sync (Atom Launcher metadata).
+        versionCode = 1
+        versionName = "1.0.0"
         multiDexEnabled = true
     }
 
-    // Don't embed the AGP "Dependency metadata" blob in the APK signing block.
-    // F-Droid's scanner rejects extra signing blocks (and it isn't reproducible).
     dependenciesInfo {
         includeInApk = false
         includeInBundle = false
     }
 
-    // Stable release signing key, supplied via environment variables in CI
-    // (see .github/workflows/release.yml). Required for F-Droid reproducible
-    // builds: the published APK must carry a consistent signing certificate so
-    // it can be matched against AllowedAPKSigningKeys in fdroiddata. Falls back
-    // to the debug key for local builds when the env vars are absent.
     val releaseStoreFile: String? = System.getenv("RELEASE_STORE_FILE")
     signingConfigs {
         create("release") {
@@ -73,7 +65,7 @@ dependencies {
 }
 
 val copyIcons = tasks.register<Copy>("copyIcons") {
-    from("${rootProject.projectDir}/icons/appstract-dark")
+    from("${rootProject.projectDir}/icons/dark")
     into("$projectDir/src/main/res/drawable-nodpi")
     include("*.png")
 }

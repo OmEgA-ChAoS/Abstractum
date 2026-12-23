@@ -9,8 +9,8 @@
         android:shortcutShortLabel="@string/navigation_view_apply">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetClass="dev.appstract.iconpack.MainActivity"
-            android:targetPackage="dev.appstract.iconpack">
+            android:targetClass="dev.abstractum.iconpack.MainActivity"
+            android:targetPackage="dev.abstractum.iconpack">
             <extra
                 android:name="position"
                 android:value="1" />
@@ -25,8 +25,8 @@
         android:shortcutShortLabel="@string/navigation_view_request">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetClass="dev.appstract.iconpack.MainActivity"
-            android:targetPackage="dev.appstract.iconpack">
+            android:targetClass="dev.abstractum.iconpack.MainActivity"
+            android:targetPackage="dev.abstractum.iconpack">
             <extra
                 android:name="position"
                 android:value="3" />
@@ -41,8 +41,8 @@
         android:shortcutShortLabel="@string/navigation_view_wallpapers">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetClass="dev.appstract.iconpack.MainActivity"
-            android:targetPackage="dev.appstract.iconpack">
+            android:targetClass="dev.abstractum.iconpack.MainActivity"
+            android:targetPackage="dev.abstractum.iconpack">
             <extra
                 android:name="position"
                 android:value="4" />

@@ -2,11 +2,11 @@
 <theme>
     <version>1</version>
 
-    <pkgName>dev.appstract.iconpack</pkgName>
-    <themeName>Appstract Icon Pack</themeName>
-    <themeInfo>Radical abstractions of your favorite icons</themeInfo>
+    <pkgName>dev.abstractum.iconpack</pkgName>
+    <themeName>Abstractum</themeName>
+    <themeInfo>Minimal geometric icons, uniformly balanced.</themeInfo>
     <preview
-        img1="preview1"
-        img2="preview2" />
+        img1="abstractum_hero"
+        img2="abstractum_drawer" />
 
 </theme>

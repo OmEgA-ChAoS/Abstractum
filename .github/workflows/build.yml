@@ -1,10 +1,10 @@
-name: Build
+name: Build & Release
 
 on:
   push:
-    branches: [main, master]
+    branches: [main]
   pull_request:
-    branches: [main, master]
+    branches: [main]
 
 jobs:
   build:
@@ -26,32 +26,33 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
-      - name: Build release APK
+      - name: Build Abstractum APK
         run: ./gradlew assembleRelease
 
-      - name: Rename APK for direct download
+      - name: Package APK
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk dist/Appstract-Custom-v5.0.8.apk
+          cp app/build/outputs/apk/release/app-release.apk dist/Abstractum-v1.0.0.apk
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v7
         with:
-          name: app-release
-          path: dist/Appstract-Custom-v5.0.8.apk
+          name: Abstractum-v1.0.0
+          path: dist/Abstractum-v1.0.0.apk
 
-      - name: Publish direct download GitHub Release
+      - name: Publish GitHub Release
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v3
         with:
-          tag_name: v5.0.8-custom
-          name: Appstract Custom v5.0.8 (676 Icons — Uniform Size)
+          tag_name: v1.0.0
+          name: Abstractum v1.0.0
           body: |
-            Personal Appstract-based icon pack (Apache-2.0, based on `mirrorkeydev/Appstract` & `yangchoo/Appstract`).
+            Initial release of **Abstractum** — a minimal geometric Android icon pack with **677 uniformly balanced icons**.
 
-            - **676 total icons** (85 custom icons + 591 upstream)
-            - **Added 5 new icons:** App Manager, APP Picks, Mind Space, Theme Store, Videos
-            - **Uniform optical sizing:** All 85 custom SVGs + 206 outlier upstream icons normalized to consistent `192×192 RGBA` (`~160–168px` optical box)
-            - **Unlimited icon requests:** Removed the 5-icon request limit & enabled sharing missing lists to any app
-          files: dist/Appstract-Custom-v5.0.8.apk
+            ### Highlights
+            - Brand-new **Obsidian & Electric Lavender** app UI, launcher icon, drawer header, and hero banner
+            - **677 uniform `192×192 RGBA` icons** (`median 163px`, zero oversized or undersized icons)
+            - **Unlimited icon requests** with direct share-to-any-app export
+            - Standalone package ID (`dev.abstractum.iconpack`) — installs cleanly as its own app
+          files: dist/Abstractum-v1.0.0.apk
           overwrite: true

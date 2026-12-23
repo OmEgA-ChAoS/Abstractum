@@ -1,24 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
-    <!-- Leave empty if you don't want to show changelog date -->
-    <string name="changelog_date">May 2026</string>
-
-    <!-- Changelog support html formatting
-    * <b> for Bold
-    * <i> for Italic
-    * <u> for Underline
-    * <a href="linkUrl">Link Text</a> for links -->
+    <string name="changelog_date">December 2026</string>
     <string-array name="changelog">
-        <item>Community fork for F-Droid</item>
-        <item>Rebuilt on CandyBar FOSS — no proprietary dependencies</item>
-        <item>590 hand-designed abstract icons</item>
-        <item>
-            <![CDATA[
-            Contribute on
-            <a href="https://github.com/yangchoo/Appstract">GitHub</a>
-            ]]>
-        </item>
+        <item><b>Abstractum v1.0.0</b> — initial standalone release</item>
+        <item>Brand-new obsidian &amp; lavender UI, launcher icon, and hero banner</item>
+        <item>677 uniformly balanced 192×192 minimal geometric icons</item>
+        <item>Unlimited icon requests with share-to-any-app support</item>
+        <item>Updated launcher activity mappings across 100+ modern apps</item>
     </string-array>
-
 </resources>

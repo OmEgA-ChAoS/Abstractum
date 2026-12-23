@@ -1,0 +1,14 @@
+Abstractum
+Copyright 2026 OmEgA-ChAoS
+
+This product includes software and artwork licensed under the Apache License, Version 2.0:
+
+- Base icon pack structure and select base icon artwork derived from Appstract
+  (https://github.com/mirrorkeydev/Appstract and https://github.com/yangchoo/Appstract),
+  Copyright Melanie Gutzmann, Yang Choo, and contributors — Apache License 2.0.
+- Android dashboard powered by CandyBar FOSS
+  (https://github.com/Donnnno/candybar-foss) — Apache License 2.0.
+- Activity mappings supplemented using Lawnicons
+  (https://github.com/LawnchairLauncher/lawnicons) — Apache License 2.0.
+
+See LICENSE.md for the full Apache License 2.0 text.

@@ -8082,4 +8082,8 @@
 	<item component="ComponentInfo{com.oplus.themestore/com.nearme.themespace.activities.ThemeActivity}" drawable="theme_store"/> <!-- Theme Store -->
 	<item component="ComponentInfo{com.coloros.video/com.heytap.video.splash.VideoSplashActivity}" drawable="coloros_videos"/> <!-- Videos -->
 
+
+	<!-- Abstractum -->
+	<item component="ComponentInfo{dev.abstractum.iconpack/dev.abstractum.iconpack.MainActivity}" drawable="abstractum"/>
+
 </resources>
