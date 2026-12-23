@@ -8086,4 +8086,11 @@
 	<!-- Abstractum -->
 	<item component="ComponentInfo{dev.abstractum.iconpack/dev.abstractum.iconpack.MainActivity}" drawable="abstractum"/>
 
+	<!-- Final 5 missing apps (Abstractum v1.1.0) -->
+	<item component="ComponentInfo{com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity}" drawable="clone_phone"/> <!-- Clone Phone -->
+	<item component="ComponentInfo{com.oplus.games/com.oplus.assistant.activity.StartActivity}" drawable="game_assistant"/> <!-- Game Assistant -->
+	<item component="ComponentInfo{com.heytap.cloud/com.heytap.cloud.home.ui.CloudLauncherActivity}" drawable="ocloud"/> <!-- OCloud -->
+	<item component="ComponentInfo{com.redteamobile.roaming/com.redteamobile.roaming.MainActivity}" drawable="oroaming"/> <!-- ORoaming -->
+	<item component="ComponentInfo{com.oplus.phonemanager/com.oplus.phonemanager.FakeActivity}" drawable="phone_manager"/> <!-- Phone Manager -->
+
 </resources>

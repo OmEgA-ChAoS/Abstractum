@@ -1292,4 +1292,11 @@
 	<item drawable="theme_store" />
 	<item drawable="coloros_videos" />
 	<item drawable="abstractum" />
+
+	<!-- Final 5 custom icons (Abstractum v1.1.0) -->
+	<item drawable="clone_phone" />
+	<item drawable="game_assistant" />
+	<item drawable="ocloud" />
+	<item drawable="oroaming" />
+	<item drawable="phone_manager" />
 </resources>

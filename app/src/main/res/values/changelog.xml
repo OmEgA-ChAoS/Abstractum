@@ -2,10 +2,9 @@
 <resources>
     <string name="changelog_date">December 2026</string>
     <string-array name="changelog">
-        <item><b>Abstractum v1.0.0</b> — initial standalone release</item>
-        <item>Brand-new obsidian &amp; lavender UI, launcher icon, and hero banner</item>
-        <item>677 uniformly balanced 192×192 minimal geometric icons</item>
-        <item>Unlimited icon requests with share-to-any-app support</item>
-        <item>Updated launcher activity mappings across 100+ modern apps</item>
+        <item><b>Abstractum v1.1.0</b> — 682 uniform icons</item>
+        <item>Added Clone Phone, Game Assistant, OCloud, ORoaming &amp; Phone Manager</item>
+        <item>Bundled custom Abstractum hero banner, drawer collage &amp; about logo in APK</item>
+        <item>Unlimited icon requests with share-to-any-app export</item>
     </string-array>
 </resources>

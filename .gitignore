@@ -30,7 +30,7 @@ local.properties
 !/icons/dark/*.png
 !/icons/light/*.png
 !app/src/main/res/mipmap-*/ic_launcher*.png
-!app/src/main/res/drawable/bothimage.png
+!app/src/main/res/drawable/*.png
 !fastlane/**/*.png
 
 # Build-generated assets (copyXMLs task)
