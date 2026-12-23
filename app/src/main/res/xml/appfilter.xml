@@ -8075,4 +8075,11 @@
 	<item component="ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher8}" drawable="duolingo"/>
 	<item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveDarkLauncherLightBulb}" drawable="duolingo"/>
 
+	<!-- Batch 3: 5 missing apps from Appstract Custom request -->
+	<item component="ComponentInfo{io.github.muntashirakon.AppManager/io.github.muntashirakon.AppManager.main.SplashActivity}" drawable="app_manager"/> <!-- App Manager -->
+	<item component="ComponentInfo{com.heytap.market/com.heytap.market.activity.MainActivity}" drawable="app_picks"/> <!-- APP Picks -->
+	<item component="ComponentInfo{com.oplus.aimemory/com.oplus.aimemory.MainActivity}" drawable="mind_space"/> <!-- Mind Space -->
+	<item component="ComponentInfo{com.oplus.themestore/com.nearme.themespace.activities.ThemeActivity}" drawable="theme_store"/> <!-- Theme Store -->
+	<item component="ComponentInfo{com.coloros.video/com.heytap.video.splash.VideoSplashActivity}" drawable="coloros_videos"/> <!-- Videos -->
+
 </resources>

@@ -3,9 +3,9 @@
 <themeInfo>
 
     <packageName>dev.appstract.iconpack</packageName>
-    <versionName>5.0.2</versionName>
-    <versionCode>3</versionCode>
-    <themeName>Appstract Icon Pack</themeName>
+    <versionName>5.0.8-custom</versionName>
+    <versionCode>8</versionCode>
+    <themeName>Appstract Custom</themeName>
 
     <themePointColor>#94E4C8</themePointColor>
     <themePreview img1="preview1" />

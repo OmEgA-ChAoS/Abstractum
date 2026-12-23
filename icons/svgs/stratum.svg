@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" version="1.1">
-  <path d="M 42,40 L 150,40 L 150,104 C 150,136 96,162 96,162 C 96,162 42,136 42,104 Z" fill="#6a86d5"/>
+  <g id="norm" transform="translate(-29.90,-36.46) scale(1.3115)">
+<path d="M 42,40 L 150,40 L 150,104 C 150,136 96,162 96,162 C 96,162 42,136 42,104 Z" fill="#6a86d5"/>
   <circle cx="96" cy="92" r="28" fill="#8fddfb"/>
-  <circle cx="96" cy="86" r="12" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 96,98 L 96,126" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 42,66 L 150,66" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="96" cy="86" r="12" fill="none" stroke="#000000" stroke-width="4.58" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 96,98 L 96,126" fill="none" stroke="#000000" stroke-width="4.58" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 42,66 L 150,66" fill="none" stroke="#000000" stroke-width="4.58" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 </svg>

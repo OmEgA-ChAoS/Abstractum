@@ -139,7 +139,7 @@
     <!-- Enable regular icon request limit
         When enabled users will be able to request only the specified number of icons.
         The number of icon a user can request should be specified in the "icon_request_limit" section -->
-    <bool name="enable_icon_request_limit">true</bool>
+    <bool name="enable_icon_request_limit">false</bool>
 
     <!-- Limit the numbers of icon a user can request
         IGNORE if "enable_icon_request_limit" option is disabled
@@ -170,12 +170,12 @@
     <!-- Enable non-mailing app to be able to send icon requests.
         By default, you can only send request using mailing apps like Gmail, Outlook etc.
         If you enable this option, your users will be able to send requests using almost any app, not just mailing apps. -->
-    <bool name="enable_non_mail_app_request">false</bool>
+    <bool name="enable_non_mail_app_request">true</bool>
 
     <!-- Hide missing app count
         In home page there is a card that shows information about how many icons are missing and covered by your icon pack app.
         If you want to hide the information then you should enable this -->
-    <bool name="hide_missing_app_count">true</bool>
+    <bool name="hide_missing_app_count">false</bool>
 
     <!-- Method to use for icon request. Value can be "email" or "arctic".
         `email` -> Sends icon requests using email
@@ -192,7 +192,7 @@
     <string name="premium_request_email"></string>
 
     <!-- Icon request email subjects. Leave empty to use default Subject. -->
-    <string name="regular_request_email_subject">Icon Request Appstract</string>
+    <string name="regular_request_email_subject">Icon Request Appstract Custom</string>
     <string name="premium_request_email_subject"></string>
 
     <!-- API keys for Arctic Manager.

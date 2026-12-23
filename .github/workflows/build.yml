@@ -9,6 +9,8 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v6
 
@@ -27,8 +29,29 @@ jobs:
       - name: Build release APK
         run: ./gradlew assembleRelease
 
+      - name: Rename APK for direct download
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release.apk dist/Appstract-Custom-v5.0.8.apk
+
       - name: Upload APK artifact
         uses: actions/upload-artifact@v7
         with:
           name: app-release
-          path: app/build/outputs/apk/release/*.apk
+          path: dist/Appstract-Custom-v5.0.8.apk
+
+      - name: Publish direct download GitHub Release
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: v5.0.8-custom
+          name: Appstract Custom v5.0.8 (676 Icons — Uniform Size)
+          body: |
+            Personal Appstract-based icon pack (Apache-2.0, based on `mirrorkeydev/Appstract` & `yangchoo/Appstract`).
+
+            - **676 total icons** (85 custom icons + 591 upstream)
+            - **Added 5 new icons:** App Manager, APP Picks, Mind Space, Theme Store, Videos
+            - **Uniform optical sizing:** All 85 custom SVGs + 206 outlier upstream icons normalized to consistent `192×192 RGBA` (`~160–168px` optical box)
+            - **Unlimited icon requests:** Removed the 5-icon request limit & enabled sharing missing lists to any app
+          files: dist/Appstract-Custom-v5.0.8.apk
+          overwrite: true

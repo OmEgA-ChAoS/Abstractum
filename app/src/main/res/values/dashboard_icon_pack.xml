@@ -2,22 +2,22 @@
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
 
     <!-- YOUR ICON PACK NAME -->
-    <string name="app_name">Appstract</string>
+    <string name="app_name">Appstract Custom</string>
 
-    <string name="theme_title">Appstract Icon Pack</string>
-    <string name="theme_name">Appstract Icon Pack</string>
+    <string name="theme_title">Appstract Custom</string>
+    <string name="theme_name">Appstract Custom</string>
 
-    <string name="theme_author">Melanie Gutzmann</string>
-    <string name="developer_name">Melanie Gutzmann</string>
-    <string name="developerName">Melanie Gutzmann</string>
-    <string name="authorName">Melanie Gutzmann</string>
+    <string name="theme_author">OmEgA-ChAoS (base: Melanie Gutzmann &amp; yangchoo)</string>
+    <string name="developer_name">OmEgA-ChAoS (base: Appstract)</string>
+    <string name="developerName">OmEgA-ChAoS (base: Appstract)</string>
+    <string name="authorName">OmEgA-ChAoS (base: Appstract)</string>
 
-    <string name="authorLink">https://github.com/yangchoo/Appstract</string>
-    <string name="developer_link">https://github.com/yangchoo/Appstract</string>
+    <string name="authorLink">https://github.com/OmEgA-ChAoS/Appstract-Custom</string>
+    <string name="developer_link">https://github.com/OmEgA-ChAoS/Appstract-Custom</string>
 
-    <string name="theme_description">Radical abstractions of your favorite icons</string>
-    <string name="theme_info">Radical abstractions of your favorite icons</string>
-    <string name="theme_ad_msg">Radical abstractions of your favorite icons</string>
+    <string name="theme_description">Personal Appstract-based icon pack with uniform 192px icons and custom additions</string>
+    <string name="theme_info">Personal Appstract-based icon pack with uniform 192px icons and custom additions</string>
+    <string name="theme_ad_msg">Personal Appstract-based icon pack</string>
 
     <string name="theme_feature">feature</string>
 

@@ -1289,4 +1289,11 @@ https://github.com/mirrorkeydev/PythonScripts/blob/master/Appstract/drawablexml/
 	<item drawable="vivi_music" />
 	<item drawable="wall_you" />
 	<item drawable="zepto" />
+
+	<!-- Batch 3: 5 new custom icons -->
+	<item drawable="app_manager" />
+	<item drawable="app_picks" />
+	<item drawable="mind_space" />
+	<item drawable="theme_store" />
+	<item drawable="coloros_videos" />
 </resources>
