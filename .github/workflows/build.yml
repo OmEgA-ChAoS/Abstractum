@@ -32,27 +32,27 @@ jobs:
       - name: Package APK
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk dist/Abstractum-v1.1.0.apk
+          cp app/build/outputs/apk/release/app-release.apk dist/Abstractum-v1.1.1.apk
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v7
         with:
-          name: Abstractum-v1.1.0
-          path: dist/Abstractum-v1.1.0.apk
+          name: Abstractum-v1.1.1
+          path: dist/Abstractum-v1.1.1.apk
 
       - name: Publish GitHub Release
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v3
         with:
-          tag_name: v1.1.0
-          name: Abstractum v1.1.0
+          tag_name: v1.1.1
+          name: Abstractum v1.1.1
           body: |
-            **Abstractum v1.1.0** — now featuring **682 uniformly balanced icons** and in-app custom imagery!
+            **Abstractum v1.1.1** — contrast polish & extra Clone Phone / Phone Manager activity mappings!
 
-            ### What's New
-            - **5 new icons added:** Clone Phone, Game Assistant, OCloud, ORoaming, Phone Manager
-            - **In-app imagery fixed:** Home hero banner (`682 ICONS` / `v1.1.0`), upgraded Navigation Drawer collage header, and About icon are now bundled inside the APK
-            - **Uniform optical sizing:** All 682 icons normalized to `192×192 RGBA` (`median 163px`)
-            - **Unlimited icon requests** with direct share-to-any-app export
-          files: dist/Abstractum-v1.1.0.apk
+            ### Fixes & Polish
+            - **High-contrast redesign:** `app_manager` (deep emerald/navy + crisp white gear) and `settings` (deep slate-blue disc + crisp white gear) now pop cleanly on **both** light and dark wallpapers
+            - **Google Drive icon refreshed:** Crisp, seamless, unmistakable tri-color Drive triangle (`google_drive`)
+            - **Clone Phone & Phone Manager mappings:** Added 7 extra OnePlus/ColorOS/Realme aliases (`BootActivity`, `coloros.backuprestore`, `coloros.phonemanager`, `realme.backuprestore`) and stripped inline comments from `appfilter.xml` items
+            - **682 uniformly balanced icons** (`192×192 RGBA`) with bundled in-app hero banner & drawer collage
+          files: dist/Abstractum-v1.1.1.apk
           overwrite_files: true

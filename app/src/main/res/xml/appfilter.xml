@@ -549,8 +549,8 @@
 	<!---gitskarios-->
 
 	<!---amaze_filemanager-->
-	<item component="ComponentInfo{com.amaze.filemanager/com.amaze.filemanager.activities.MainActivity}" drawable="amaze_filemanager" /> <!-- fdroid version-->
-	<item component="ComponentInfo{com.amaze.filemanager/com.amaze.filemanager.ui.activities.MainActivity}" drawable="amaze_filemanager" /> <!-- playstore version-->
+	<item component="ComponentInfo{com.amaze.filemanager/com.amaze.filemanager.activities.MainActivity}" drawable="amaze_filemanager" />
+	<item component="ComponentInfo{com.amaze.filemanager/com.amaze.filemanager.ui.activities.MainActivity}" drawable="amaze_filemanager" />
 
 	<!---amazon_video-->
 
@@ -1166,7 +1166,7 @@
 	<!---kijiji-->
 
 	<!---ebay_kleinanzeigen-->
-		<item component="ComponentInfo{com.ebay.kleinanzeigen/ebk.home.HomeActivity}" drawable="ebay"/> <!-- old? -->
+		<item component="ComponentInfo{com.ebay.kleinanzeigen/ebk.home.HomeActivity}" drawable="ebay"/>
 	<item component="ComponentInfo{com.ebay.kleinanzeigen/ebk.ui.splash.SplashActivity}" drawable="ebay"/>
 
 	<!---ebay-->
@@ -2742,8 +2742,8 @@
 	<!---keepass_to_android-->
 
 	<!---KeepassDX-->
-	<item component="ComponentInfo{com.kunzisoft.keepass.libre/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity}" drawable="keepassdx"/> <!-- fdroid version-->
-	<item component="ComponentInfo{com.kunzisoft.keepass.free/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity}" drawable="keepassdx"/> <!-- playstore version-->
+	<item component="ComponentInfo{com.kunzisoft.keepass.libre/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity}" drawable="keepassdx"/>
+	<item component="ComponentInfo{com.kunzisoft.keepass.free/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity}" drawable="keepassdx"/>
 
 	<!---kik-->
 
@@ -3709,9 +3709,9 @@
 	<!---ifood-->
 
 	<!---Rocket_Chat-->
-	<item component="ComponentInfo{com.konecty.rocket.chat/com.konecty.rocket.chat.MainActivity}" drawable="rocket_chat" /> <!-- already in appfilter -->
-	<item component="ComponentInfo{chat.rocket.android/com.zoontek.rnbootsplash.RNBootSplashActivity}" drawable="rocket_chat"/> <!-- at my device -->
-	<item component="ComponentInfo{chat.rocket.android/chat.rocket.android.authentication.ui.AuthenticationActivity}" drawable="rocket_chat" /> <!-- found via google -->
+	<item component="ComponentInfo{com.konecty.rocket.chat/com.konecty.rocket.chat.MainActivity}" drawable="rocket_chat" />
+	<item component="ComponentInfo{chat.rocket.android/com.zoontek.rnbootsplash.RNBootSplashActivity}" drawable="rocket_chat"/>
+	<item component="ComponentInfo{chat.rocket.android/chat.rocket.android.authentication.ui.AuthenticationActivity}" drawable="rocket_chat" />
 
 	<!---nzb360-->
 
@@ -3845,7 +3845,7 @@
 
 	<!---firefox_focus-->
 	<item component="ComponentInfo{org.mozilla.focus/org.mozilla.focus.activity.MainActivity}" drawable="firefox_focus" />
-	<item component="ComponentInfo{org.mozilla.klar/org.mozilla.focus.activity.MainActivity}" drawable="firefox_focus" /> <!-- differnt german version?-->
+	<item component="ComponentInfo{org.mozilla.klar/org.mozilla.focus.activity.MainActivity}" drawable="firefox_focus" />
 
 	<!---hangouts_meet-->
 
@@ -3997,7 +3997,7 @@
 	<!---flixbus-->
 
 	<!---warnwetter-->
-		<item component="ComponentInfo{de.dwd.warnapp/de.dwd.warnapp.MainActivity}" drawable="weather" /> <!-- old entry?-->
+		<item component="ComponentInfo{de.dwd.warnapp/de.dwd.warnapp.MainActivity}" drawable="weather" />
 	<item component="ComponentInfo{de.dwd.warnapp/de.dwd.warnapp.base.MainActivity}" drawable="weather" />
 
 	<!---zdf_mediathek-->
@@ -4870,7 +4870,7 @@
 	<item component="ComponentInfo{au.com.up.money/au.com.up.money.MainActivity}" drawable="up"/>
 
 	<!-- c:geo -->
-	<item component="ComponentInfo{cgeo.geocaching/cgeo.geocaching.MainActivity}" drawable="geocaching"/> <!-- deprecated? -->
+	<item component="ComponentInfo{cgeo.geocaching/cgeo.geocaching.MainActivity}" drawable="geocaching"/>
 	<item component="ComponentInfo{cgeo.geocaching/cgeo.geocaching.SplashActivity}" drawable="geocaching"/>
 
 	<!-- SecureGo -->
@@ -7775,34 +7775,34 @@
 	<item component="ComponentInfo{com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity}" drawable="gemini"/>
 
 	<!-- Custom missing app icons (28 mappings: 27 new + 1 existing Myntra alias) -->
-	<item component="ComponentInfo{com.google.android.apps.antigravity/com.google.android.apps.antigravity.mobile.MobileMainActivity}" drawable="antigravity"/> <!-- Antigravity -->
-	<item component="ComponentInfo{net.gcsolutions.bankbaroda/net.gcsolutions.bankbaroda.view.WelcomeActivity}" drawable="baroda_gurukul"/> <!-- Baroda Gurukul -->
-	<item component="ComponentInfo{com.music.bitchord/com.music.bitchord.LauncherDefault}" drawable="bitchord"/> <!-- BitChord -->
-	<item component="ComponentInfo{com.bankofbaroda.bobworlddmb/com.digitalmobileapp.MainActivity}" drawable="bob_world"/> <!-- bob World 2.0 -->
-	<item component="ComponentInfo{org.npci.token.bob/org.npci.token.MainActivity}" drawable="bob_world_digital_rupee"/> <!-- bob World Digital Rupee -->
-	<item component="ComponentInfo{com.boi.ua.android/com.boi.ua.MainActivity}" drawable="boi_mobile"/> <!-- BOI Mobile -->
-	<item component="ComponentInfo{com.lagradost.cloudstream3/com.lagradost.cloudstream3.ui.account.AccountSelectActivity2}" drawable="cloudstream"/> <!-- CloudStream -->
-	<item component="ComponentInfo{com.coindcx.btc/com.coindcx.MainActivity}" drawable="coindcx"/> <!-- CoinDCX -->
-	<item component="ComponentInfo{com.gymmane.app/com.gymmane.app.IconDefault}" drawable="gymmane"/> <!-- GymMane -->
-	<item component="ComponentInfo{com.haseebno1.haseebflix/com.haseebno1.haseebflix.HaseebFlixActivity}" drawable="haseebflix"/> <!-- HaseebFlix -->
-	<item component="ComponentInfo{com.bpcl.hellob2c/com.bpcl.hellob2c.view.common_experiences.onboarding.view.SplashActivity}" drawable="hello_bpcl"/> <!-- Hello BPCL -->
-	<item component="ComponentInfo{com.hobi.android/com.hobi.android.MainActivity}" drawable="hobi"/> <!-- Hobi -->
-	<item component="ComponentInfo{in.swiggy.android.instamart/in.swiggy.android.FestiveIcon}" drawable="instamart"/> <!-- Instamart -->
-	<item component="ComponentInfo{com.nexo.kotoba/com.nexo.kotoba.MainActivity}" drawable="kotoba"/> <!-- Kotoba -->
-	<item component="ComponentInfo{com.oplus.aiassistant/com.oplus.aiassistant.shell.AiAssistantShellActivity}" drawable="mind_pilot"/> <!-- Mind Pilot -->
-	<item component="ComponentInfo{com.ustwogames.mv3/com.unity3d.player.UnityPlayerActivity}" drawable="monument_valley_3"/> <!-- Monument Valley 3 -->
-	<item component="ComponentInfo{app.marlboroadvance.mpvflux/app.marlboroadvance.mpvex.MainActivity}" drawable="mpvflux"/> <!-- MpvFlux -->
-	<item component="ComponentInfo{com.mybharatjobs/com.mybharatjobs.MainActivity}" drawable="my_bharat_jobs"/> <!-- My Bharat Jobs -->
-	<item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.CHRISTMAS_PRIMARY}" drawable="myntra"/> <!-- Myntra -->
-	<item component="ComponentInfo{com.orion.store/com.orion.store.IconMidnight}" drawable="orion_store"/> <!-- Orion Store -->
-	<item component="ComponentInfo{com.coloros.ocrscanner/com.oplus.scanner.ui.main.CameraActivity}" drawable="osee"/> <!-- OSee -->
-	<item component="ComponentInfo{com.ownly.customer/com.ownly.customer.MainActivityDefaultIcon}" drawable="ownly"/> <!-- Ownly -->
-	<item component="ComponentInfo{com.bilingify.readest/com.bilingify.readest.MainActivity}" drawable="readest"/> <!-- Readest -->
-	<item component="ComponentInfo{com.daryan.tessera/com.daryan.tessera.MainActivity}" drawable="tessera"/> <!-- Tessera -->
-	<item component="ComponentInfo{in.swiggy.android.toing/in.swiggy.android.HomeIcon}" drawable="toing"/> <!-- toing -->
-	<item component="ComponentInfo{com.coloros.translate/com.coloros.translate.ui.main.NewMainActivity}" drawable="coloros_translate"/> <!-- Translate -->
-	<item component="ComponentInfo{com.excellonsoft.bajajtriumph/com.excellonsoft.bajajtriumph.MainActivity}" drawable="triumph_india"/> <!-- Triumph India -->
-	<item component="ComponentInfo{com.sidhant.watersort/com.sidhant.watersort.MainActivity}" drawable="water_sort"/> <!-- Water Sort -->
+	<item component="ComponentInfo{com.google.android.apps.antigravity/com.google.android.apps.antigravity.mobile.MobileMainActivity}" drawable="antigravity"/>
+	<item component="ComponentInfo{net.gcsolutions.bankbaroda/net.gcsolutions.bankbaroda.view.WelcomeActivity}" drawable="baroda_gurukul"/>
+	<item component="ComponentInfo{com.music.bitchord/com.music.bitchord.LauncherDefault}" drawable="bitchord"/>
+	<item component="ComponentInfo{com.bankofbaroda.bobworlddmb/com.digitalmobileapp.MainActivity}" drawable="bob_world"/>
+	<item component="ComponentInfo{org.npci.token.bob/org.npci.token.MainActivity}" drawable="bob_world_digital_rupee"/>
+	<item component="ComponentInfo{com.boi.ua.android/com.boi.ua.MainActivity}" drawable="boi_mobile"/>
+	<item component="ComponentInfo{com.lagradost.cloudstream3/com.lagradost.cloudstream3.ui.account.AccountSelectActivity2}" drawable="cloudstream"/>
+	<item component="ComponentInfo{com.coindcx.btc/com.coindcx.MainActivity}" drawable="coindcx"/>
+	<item component="ComponentInfo{com.gymmane.app/com.gymmane.app.IconDefault}" drawable="gymmane"/>
+	<item component="ComponentInfo{com.haseebno1.haseebflix/com.haseebno1.haseebflix.HaseebFlixActivity}" drawable="haseebflix"/>
+	<item component="ComponentInfo{com.bpcl.hellob2c/com.bpcl.hellob2c.view.common_experiences.onboarding.view.SplashActivity}" drawable="hello_bpcl"/>
+	<item component="ComponentInfo{com.hobi.android/com.hobi.android.MainActivity}" drawable="hobi"/>
+	<item component="ComponentInfo{in.swiggy.android.instamart/in.swiggy.android.FestiveIcon}" drawable="instamart"/>
+	<item component="ComponentInfo{com.nexo.kotoba/com.nexo.kotoba.MainActivity}" drawable="kotoba"/>
+	<item component="ComponentInfo{com.oplus.aiassistant/com.oplus.aiassistant.shell.AiAssistantShellActivity}" drawable="mind_pilot"/>
+	<item component="ComponentInfo{com.ustwogames.mv3/com.unity3d.player.UnityPlayerActivity}" drawable="monument_valley_3"/>
+	<item component="ComponentInfo{app.marlboroadvance.mpvflux/app.marlboroadvance.mpvex.MainActivity}" drawable="mpvflux"/>
+	<item component="ComponentInfo{com.mybharatjobs/com.mybharatjobs.MainActivity}" drawable="my_bharat_jobs"/>
+	<item component="ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.CHRISTMAS_PRIMARY}" drawable="myntra"/>
+	<item component="ComponentInfo{com.orion.store/com.orion.store.IconMidnight}" drawable="orion_store"/>
+	<item component="ComponentInfo{com.coloros.ocrscanner/com.oplus.scanner.ui.main.CameraActivity}" drawable="osee"/>
+	<item component="ComponentInfo{com.ownly.customer/com.ownly.customer.MainActivityDefaultIcon}" drawable="ownly"/>
+	<item component="ComponentInfo{com.bilingify.readest/com.bilingify.readest.MainActivity}" drawable="readest"/>
+	<item component="ComponentInfo{com.daryan.tessera/com.daryan.tessera.MainActivity}" drawable="tessera"/>
+	<item component="ComponentInfo{in.swiggy.android.toing/in.swiggy.android.HomeIcon}" drawable="toing"/>
+	<item component="ComponentInfo{com.coloros.translate/com.coloros.translate.ui.main.NewMainActivity}" drawable="coloros_translate"/>
+	<item component="ComponentInfo{com.excellonsoft.bajajtriumph/com.excellonsoft.bajajtriumph.MainActivity}" drawable="triumph_india"/>
+	<item component="ComponentInfo{com.sidhant.watersort/com.sidhant.watersort.MainActivity}" drawable="water_sort"/>
 
 	<!-- Batch 1 & 2 custom Appstract icons + Lawnicons activity aliases (53 new + 4 aliases) -->
 	<!-- Appstract -->
@@ -8076,21 +8076,30 @@
 	<item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveDarkLauncherLightBulb}" drawable="duolingo"/>
 
 	<!-- Batch 3: 5 missing apps from Appstract Custom request -->
-	<item component="ComponentInfo{io.github.muntashirakon.AppManager/io.github.muntashirakon.AppManager.main.SplashActivity}" drawable="app_manager"/> <!-- App Manager -->
-	<item component="ComponentInfo{com.heytap.market/com.heytap.market.activity.MainActivity}" drawable="app_picks"/> <!-- APP Picks -->
-	<item component="ComponentInfo{com.oplus.aimemory/com.oplus.aimemory.MainActivity}" drawable="mind_space"/> <!-- Mind Space -->
-	<item component="ComponentInfo{com.oplus.themestore/com.nearme.themespace.activities.ThemeActivity}" drawable="theme_store"/> <!-- Theme Store -->
-	<item component="ComponentInfo{com.coloros.video/com.heytap.video.splash.VideoSplashActivity}" drawable="coloros_videos"/> <!-- Videos -->
+	<item component="ComponentInfo{io.github.muntashirakon.AppManager/io.github.muntashirakon.AppManager.main.SplashActivity}" drawable="app_manager"/>
+	<item component="ComponentInfo{com.heytap.market/com.heytap.market.activity.MainActivity}" drawable="app_picks"/>
+	<item component="ComponentInfo{com.oplus.aimemory/com.oplus.aimemory.MainActivity}" drawable="mind_space"/>
+	<item component="ComponentInfo{com.oplus.themestore/com.nearme.themespace.activities.ThemeActivity}" drawable="theme_store"/>
+	<item component="ComponentInfo{com.coloros.video/com.heytap.video.splash.VideoSplashActivity}" drawable="coloros_videos"/>
 
 
 	<!-- Abstractum -->
 	<item component="ComponentInfo{dev.abstractum.iconpack/dev.abstractum.iconpack.MainActivity}" drawable="abstractum"/>
 
 	<!-- Final 5 missing apps (Abstractum v1.1.0) -->
-	<item component="ComponentInfo{com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity}" drawable="clone_phone"/> <!-- Clone Phone -->
-	<item component="ComponentInfo{com.oplus.games/com.oplus.assistant.activity.StartActivity}" drawable="game_assistant"/> <!-- Game Assistant -->
-	<item component="ComponentInfo{com.heytap.cloud/com.heytap.cloud.home.ui.CloudLauncherActivity}" drawable="ocloud"/> <!-- OCloud -->
-	<item component="ComponentInfo{com.redteamobile.roaming/com.redteamobile.roaming.MainActivity}" drawable="oroaming"/> <!-- ORoaming -->
-	<item component="ComponentInfo{com.oplus.phonemanager/com.oplus.phonemanager.FakeActivity}" drawable="phone_manager"/> <!-- Phone Manager -->
+	<item component="ComponentInfo{com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity}" drawable="clone_phone"/>
+	<item component="ComponentInfo{com.oplus.games/com.oplus.assistant.activity.StartActivity}" drawable="game_assistant"/>
+	<item component="ComponentInfo{com.heytap.cloud/com.heytap.cloud.home.ui.CloudLauncherActivity}" drawable="ocloud"/>
+	<item component="ComponentInfo{com.redteamobile.roaming/com.redteamobile.roaming.MainActivity}" drawable="oroaming"/>
+	<item component="ComponentInfo{com.oplus.phonemanager/com.oplus.phonemanager.FakeActivity}" drawable="phone_manager"/>
+
+	<!-- Additional Clone Phone & Phone Manager aliases (v1.1.1) -->
+	<item component="ComponentInfo{com.oneplus.backuprestore/com.oneplus.backuprestore.activity.BootActivity}" drawable="clone_phone"/>
+	<item component="ComponentInfo{com.coloros.backuprestore/com.coloros.backuprestore.activity.BootActivity}" drawable="clone_phone"/>
+	<item component="ComponentInfo{com.coloros.backuprestore/com.coloros.phoneclone.PhoneCloneMainActivity}" drawable="clone_phone"/>
+	<item component="ComponentInfo{com.coloros.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity}" drawable="clone_phone"/>
+	<item component="ComponentInfo{com.realme.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity}" drawable="clone_phone"/>
+	<item component="ComponentInfo{com.coloros.phonemanager/com.coloros.phonemanager.FakeActivity}" drawable="phone_manager"/>
+	<item component="ComponentInfo{com.coloros.phonemanager/com.oplus.phonemanager.FakeActivity}" drawable="phone_manager"/>
 
 </resources>

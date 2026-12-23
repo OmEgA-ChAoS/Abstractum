@@ -2,9 +2,9 @@
 <resources>
     <string name="changelog_date">December 2026</string>
     <string-array name="changelog">
-        <item><b>Abstractum v1.1.0</b> — 682 uniform icons</item>
-        <item>Added Clone Phone, Game Assistant, OCloud, ORoaming &amp; Phone Manager</item>
-        <item>Bundled custom Abstractum hero banner, drawer collage &amp; about logo in APK</item>
-        <item>Unlimited icon requests with share-to-any-app export</item>
+        <item><b>Abstractum v1.1.1</b> — contrast polish &amp; activity alias fixes</item>
+        <item>Redesigned App Manager &amp; Settings with crisp high-contrast dark slate/emerald fills</item>
+        <item>Upgraded Google Drive to a clean, unmistakable tri-color triangle</item>
+        <item>Added 7 extra Clone Phone &amp; Phone Manager aliases and cleaned appfilter.xml</item>
     </string-array>
 </resources>
