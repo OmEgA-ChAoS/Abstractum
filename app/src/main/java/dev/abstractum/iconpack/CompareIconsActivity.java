@@ -26,6 +26,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AppCompatActivity;
 
+import android.content.res.XmlResourceParser;
 import org.xmlpull.v1.XmlPullParser;
 
 import java.util.ArrayList;
@@ -274,7 +275,7 @@ public class CompareIconsActivity extends AppCompatActivity {
 
     private Map<String, String> parseAppFilter() {
         Map<String, String> map = new HashMap<>();
-        try (XmlPullParser parser = getResources().getXml(R.xml.appfilter)) {
+        try (XmlResourceParser parser = getResources().getXml(R.xml.appfilter)) {
             int event = parser.getEventType();
             while (event != XmlPullParser.END_DOCUMENT) {
                 if (event == XmlPullParser.START_TAG && "item".equals(parser.getName())) {
