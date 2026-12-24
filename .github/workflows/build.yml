@@ -5,6 +5,7 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 jobs:
   build:
@@ -84,7 +85,7 @@ jobs:
             - **6 recognisability upgrades:** `instagram`, `vivi_music`, `twitter` (`X`), `amazon_prime_video`, `hotstar`, and `snapchat`
             - **8 original blurred gradient wallpapers** (`1080×2400`) updated to load from `OmEgA-ChAoS/Abstractum`
             - **10 functional icon categories**, **Compare Icons** (Original vs. Themed) launcher shortcut, `THIRD_PARTY_LICENSES.md`, and trademark disclaimer
-            - Signed with the persistent release keystore configured in GitHub Secrets
+            - **Permanent release signing enabled:** First release signed with Abstractum's permanent release keystore (`SHA-256: 03:C9:4F:91:29:BC:D0:3C:D0:63:DF:84:AB:31:EF:3F:A7:56:32:9E:73:5D:02:DD:7E:F7:B4:EE:85:44:7A:3F`). If updating from an older ephemeral debug build (`v1.0.0–v1.2.0`), uninstall once before installing `v1.2.1`; all future updates will install seamlessly in place.
           files: |
             dist/Abstractum-v1.2.1.apk
             dist/Abstractum-v1.2.1.apk.sha256
