@@ -78,6 +78,7 @@
     <item drawable="youtube" />
     <item drawable="youtube_music" />
     <category title="Social &amp; Communication" />
+    <item drawable="myinsta" />
     <item drawable="bluesky" />
     <item drawable="boomerang_instagram" />
     <item drawable="color_line" />
@@ -113,6 +114,9 @@
     <item drawable="whatsapp_business" />
     <item drawable="zoom" />
     <category title="Music &amp; Entertainment" />
+    <item drawable="youtube_morphe" />
+    <item drawable="youtube_music_vanced" />
+    <item drawable="youtube_vanced" />
     <item drawable="amazon_music" />
     <item drawable="amazon_prime_video" />
     <item drawable="androidtv_remote" />

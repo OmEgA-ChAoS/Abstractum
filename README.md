@@ -12,10 +12,12 @@
 
 ---
 
-## Highlights (v1.2.1)
+## Highlights (v1.2.2)
 
-- **Restored Abstractum identity:** App name, launcher icon, splash screen, hero banner, drawer header, about section, and metadata are all **Abstractum** (fixing the mistaken `OmEgA` app branding in `v1.2.0`, which is marked superseded).
-- **723 uniformly balanced icons** (`192×192 RGBA`) organized across **10 functional categories** (`Abstractum & Generic`, `Google`, `Social & Communication`, `Music & Entertainment`, `Banking & Payments`, `Shopping & Travel`, `Productivity`, `Browsers & Privacy`, `System & Utilities`, `More Apps`) plus an **All** tab.
+- **Restored Abstractum identity & frameless DNA:** App name, launcher icon, splash screen, banners, and metadata are all **Abstractum**, and key icons (`instagram`, `vivi_music`, `vi_music`, `twitter`, `amazon_prime_video`, `hotstar`, `snapchat`, `revanced`, `threads`, `bluesky`, `jiocinema`) use Abstractum's unboxed geometric + overflowing monoline style.
+- **Pack-wide contrast & optical size balance:** **727 icons** (`192×192 RGBA`) tuned for crisp white-stroke-vs-fill contrast (including `termux`, `whatsapp`, `flipkart`, `filemanager`, `alexa`, `kindle`, `spotify`, `camera`, etc.) and perceptually balanced sizes across squares, circles, triangles, and open glyphs.
+- **Distinct variant/mod app icons:** Separate icons for `youtube_morphe`, `youtube_vanced`, `youtube_music_vanced`, and `myinsta` alongside stock `youtube`, `youtube_music`, and `instagram`.
+- **10 functional categories** (`Abstractum & Generic`, `Google`, `Social & Communication`, `Music & Entertainment`, `Banking & Payments`, `Shopping & Travel`, `Productivity`, `Browsers & Privacy`, `System & Utilities`, `More Apps`) plus an **All** tab.
 - **Sharpened recognisability** on core apps: `instagram`, `vivi_music`, `twitter` (`X`), `amazon_prime_video`, `hotstar`, and `snapchat` — preserving the signature flat-geometric + crisp monoline style.
 - **25 new essential apps** including `threads`, `bluesky`, `mastodon`, `google_meet`, `google_pay`, `hdfc_bank`, `sbi_yono`, `kotak_811`, `revolut`, `nykaa`, `vi_music`, `jiocinema`, `stremio`, `revanced`, `obsidian`, `todoist`, `microsoft_onenote`, `vivaldi`, `gitlab`, `shizuku`, `obtainium`, `aurora_store`, `tailscale`, `wireguard`, and `mullvad`.
 - **16 generic category fallback icons** (`generic_app`, `generic_social`, `generic_browser`, `generic_music`, `generic_video`, `generic_camera`, `generic_gallery`, `generic_files`, `generic_finance`, `generic_shopping`, `generic_productivity`, `generic_chat`, `generic_email`, `generic_game`, `generic_tool`, `generic_system`).
@@ -63,7 +65,8 @@ python3 scripts/add_icon.py --validate
 
 ## Version History
 
-- **v1.2.1 (`versionCode = 5`) — Abstractum (branch prepared):** Restored Abstractum app branding, launcher icon, splash, banners, and repository name while keeping all 723 icons, 6 recognisability upgrades, 16 generic fallbacks, 8 wallpapers, functional categories, and Compare Icons.
+- **v1.2.2 (`versionCode = 6`) — Abstractum:** Pack-wide internal contrast polish (Termux, WhatsApp, Flipkart, File Manager, Alexa, Kindle, Spotify, Camera & more), restored frameless overflowing-line DNA across key v1.2 icons, optical size balancing (`141–174px` range, median `154px`), and 4 distinct variant/mod app icons (`youtube_morphe`, `youtube_vanced`, `youtube_music_vanced`, `myinsta` — 727 icons total). Seamless in-place update over `v1.2.1`.
+- **v1.2.1 (`versionCode = 5`) — Abstractum:** First release signed with the permanent release keystore; restored Abstractum app branding, launcher icon, splash, banners, and repository name while keeping all 723 icons, 6 recognisability upgrades, 16 generic fallbacks, 8 wallpapers, functional categories, and Compare Icons.
 - **v1.2.0 (`versionCode = 4`) — *[Superseded]*:** Incorrectly branded as `OmEgA` and signed with an ephemeral debug keystore. Preserved for history only.
 - **v1.1.1 (`versionCode = 3`) — Abstractum:** High-contrast `app_manager` & `settings`, refreshed `google_drive`, extra Clone Phone / Phone Manager activity aliases.
 - **v1.1.0 (`versionCode = 2`) — Abstractum:** Added final 5 icons and fixed bundled in-app banner drawables.
