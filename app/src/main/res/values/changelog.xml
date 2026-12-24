@@ -2,11 +2,11 @@
 <resources>
     <string name="changelog_date">December 2026</string>
     <string-array name="changelog">
-        <item><b>Abstractum v1.2.2</b> — pack-wide contrast fix, frameless DNA &amp; distinct variant icons</item>
+        <item><b>Abstractum v1.2.2</b> — pack-wide contrast fix, frameless style &amp; distinct variant icons</item>
         <item>Fixed low internal white-stroke-vs-fill contrast across the entire pack (including Termux, WhatsApp, Flipkart, File Manager, Alexa, Kindle, Spotify, Camera &amp; hundreds more)</item>
-        <item>Returned key v1.2 icons (`instagram`, `vivi_music`, `vi_music`, `twitter`, `amazon_prime_video`, `hotstar`, `snapchat`, `revanced`, `threads`, `bluesky`, `jiocinema`) to Abstractum's frameless overflowing-line geometric DNA</item>
+        <item>Returned key v1.2 icons (Instagram, Vivi Music, Vi Music, X, Prime Video, Hotstar, Snapchat, ReVanced, Threads, Bluesky, JioCinema) to the frameless overflowing-line geometric style</item>
         <item>Added <b>4 distinct icons</b> for variant/mod apps: YouTube Morphe, YouTube Vanced, YouTube Music Vanced &amp; MyInsta (<b>727 icons total</b>)</item>
-        <item>Applied perceptual optical-size balancing across all 727 icons so squares, circles, triangles &amp; open glyphs look evenly sized</item>
-        <item>Signed with Abstractum's permanent release keystore — installs seamlessly right over v1.2.1 without uninstalling</item>
+        <item>Applied optical-size balancing across all 727 icons so squares, circles, triangles &amp; open shapes look evenly sized</item>
+        <item>Signed with the permanent Abstractum release keystore — updates right over v1.2.1 without uninstalling</item>
     </string-array>
 </resources>
