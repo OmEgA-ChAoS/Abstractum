@@ -19,6 +19,10 @@ public class CandyBar extends CandyBarApplication {
         configuration.setGenerateAppFilter(true);
         configuration.setGenerateAppMap(true);
         configuration.setGenerateThemeResources(true);
+        configuration.setShowTabAllIcons(true);
+        configuration.setShowTabIconsCount(true);
+        configuration.setHighQualityPreviewEnabled(true);
+        configuration.setDashboardThemingEnabled(true);
         return configuration;
     }
 }

@@ -844,7 +844,7 @@
 	<item component="ComponentInfo{com.popular.app.android/com.siddhatech.tutorial.TutorialActivity}" drawable="bank" />
 	<item component="ComponentInfo{com.rbs.mobile.android.rbs/co.uk.rbsg.mobile.android.feature.registration.WelcomeActivity}" drawable="bank"/>
 	<item component="ComponentInfo{com.scotiabank.mobile/com.scotiabank.mobile.MobileBanking}" drawable="bank" />
-	<item component="ComponentInfo{com.snapwork.hdfc/com.snapwork.hdfc.HDFCBank}" drawable="bank" />
+	<item component="ComponentInfo{com.snapwork.hdfc/com.snapwork.hdfc.HDFCBank}" drawable="hdfc_bank" />
 	<item component="ComponentInfo{com.softek.ofxclmobile.macu/com.softek.mfm.SplashActivity}" drawable="bank" />
 	<item component="ComponentInfo{com.td/com.td.mobile.controllers.SplashActivity}" drawable="bank" />
 	<item component="ComponentInfo{com.unicredit/com.unicredit.UniCreditMobileBanking}" drawable="bank" />
@@ -858,7 +858,7 @@
 	<item component="ComponentInfo{ro.ing.mobile.banking.android.activity/ro.ing.mobile.banking.android.activity.ClientWebViewActivity}" drawable="bank" />
 	<item component="ComponentInfo{se.swedbank.mobil/se.swedbank.mobilbank.MainMenuActivity}" drawable="bank" />
 	<item component="ComponentInfo{uk.co.santander.santanderUK/uk.co.santander.mobile.activities.SplashActivity}" drawable="bank" />
-	<item component="ComponentInfo{com.snapwork.hdfc/com.hdfc.retail.netbanking.HDFCBank}" drawable="bank"/>
+	<item component="ComponentInfo{com.snapwork.hdfc/com.hdfc.retail.netbanking.HDFCBank}" drawable="hdfc_bank"/>
 	<item component="ComponentInfo{com.snapwork.hdfcbank/com.snapwork.hdfcbank.HDFCBank}" drawable="bank"/>
 	<item component="ComponentInfo{com.nu.production/br.com.nubank.shell.screens.splash.SplashActivity}" drawable="bank"/>
 	<item component="ComponentInfo{com.tdbank/com.td.dcts.android.us.app.SplashScreenActivity}" drawable="bank"/>
@@ -1443,7 +1443,7 @@
 	<!---spaces-->
 
 	<!---duo-->
-	<item component="ComponentInfo{com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivity}" drawable="duo" />
+	<item component="ComponentInfo{com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivity}" drawable="google_meet" />
 
 	<!---google_translate-->
 	<item component="ComponentInfo{com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity}" drawable="google_translate" />
@@ -1453,9 +1453,9 @@
 	<!---google_project_fi-->
 
 	<!---android_pay-->
-	<item component="ComponentInfo{com.google.android.apps.nbu.paisa.user/com.google.android.apps.nbu.paisa.user.launcher.LauncherActivity}" drawable="android_pay" />
-	<item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.cardlist.CardListActivity}" drawable="android_pay" />
-	<item component="ComponentInfo{com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.MainActivity}" drawable="android_pay"/>
+	<item component="ComponentInfo{com.google.android.apps.nbu.paisa.user/com.google.android.apps.nbu.paisa.user.launcher.LauncherActivity}" drawable="google_pay" />
+	<item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.cardlist.CardListActivity}" drawable="google_pay" />
+	<item component="ComponentInfo{com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.MainActivity}" drawable="google_pay"/>
 
 	<!---google_wallpapers-->
 
@@ -1865,7 +1865,7 @@
 	<!---microsoft_office_lens-->
 
 	<!---microsoft_one_note-->
-	<item component="ComponentInfo{com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity}" drawable="microsoft_one_note" />
+	<item component="ComponentInfo{com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity}" drawable="microsoft_onenote" />
 
 	<!---microsoft_outlook-->
 	<item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity}" drawable="microsoft_outlook" />
@@ -6369,22 +6369,22 @@
 	<item component="ComponentInfo{com.google.android.apps.messaging/com.google.android.archive.ReactivateActivity}" drawable="messages"/>
 	<item component="ComponentInfo{com.google.android.apps.messaging/com.kyant.vanilla.MainActivity}" drawable="messages"/>
 	<item component="ComponentInfo{com.google.android.apps.nbu.files/.home.HomeActivity}" drawable="google_files"/>
-	<item component="ComponentInfo{com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.LauncherActivity}" drawable="android_pay"/>
+	<item component="ComponentInfo{com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.LauncherActivity}" drawable="google_pay"/>
 	<item component="ComponentInfo{com.google.android.apps.photos/com.google.android.archive.ReactivateActivity}" drawable="google_photos"/>
 	<item component="ComponentInfo{com.google.android.apps.playconsole/com.google.android.apps.play.console.mobile.MainActivity}" drawable="play_developer_console"/>
 	<item component="ComponentInfo{com.google.android.apps.recorder/com.google.android.apps.recorder.ui.recordings.LauncherActivity}" drawable="sound_recorder"/>
 	<item component="ComponentInfo{com.google.android.apps.safetyhub/com.google.android.apps.safetyhub.home.HomePageAppInfoEntry}" drawable="personal_safety"/>
-	<item component="ComponentInfo{com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivitySecondLauncher}" drawable="duo"/>
-	<item component="ComponentInfo{com.google.android.apps.tachyon/com.google.android.archive.ReactivateActivity}" drawable="duo"/>
+	<item component="ComponentInfo{com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivitySecondLauncher}" drawable="google_meet"/>
+	<item component="ComponentInfo{com.google.android.apps.tachyon/com.google.android.archive.ReactivateActivity}" drawable="google_meet"/>
 	<item component="ComponentInfo{com.google.android.apps.tasks/com.google.android.archive.ReactivateActivity}" drawable="google_tasks"/>
 	<item component="ComponentInfo{com.google.android.apps.translate/.TranslateActivity}" drawable="google_translate"/>
 	<item component="ComponentInfo{com.google.android.apps.translate/com.google.android.apps.translate.HomeActivity}" drawable="google_translate"/>
-	<item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.GooglePayActivity}" drawable="android_pay"/>
-	<item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.WalletRootActivity}" drawable="android_pay"/>
-	<item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.entrypoint.WalletRootActivity}" drawable="android_pay"/>
-	<item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.growth.migration.OldLauncherActivity}" drawable="android_pay"/>
-	<item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.home.HomeActivity}" drawable="android_pay"/>
-	<item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity}" drawable="android_pay"/>
+	<item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.GooglePayActivity}" drawable="google_pay"/>
+	<item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.WalletRootActivity}" drawable="google_pay"/>
+	<item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.entrypoint.WalletRootActivity}" drawable="google_pay"/>
+	<item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.growth.migration.OldLauncherActivity}" drawable="google_pay"/>
+	<item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.home.HomeActivity}" drawable="google_pay"/>
+	<item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity}" drawable="google_pay"/>
 	<item component="ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.settings.MultiPaneLauncherActivity}" drawable="digital_wellbeing"/>
 	<item component="ComponentInfo{com.google.android.apps.youtube.creator/.main.MainActivity}" drawable="youtube_studio"/>
 	<item component="ComponentInfo{com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.activities.SplashActivity}" drawable="youtube_studio"/>
@@ -6627,7 +6627,7 @@
 	<item component="ComponentInfo{com.microsoft.office.excel/com.microsoft.office.excel.excelMainActivity}" drawable="microsoft_excel"/>
 	<item component="ComponentInfo{com.microsoft.office.officehubrow/com.google.android.archive.ReactivateActivity}" drawable="microsoft_office"/>
 	<item component="ComponentInfo{com.microsoft.office.officehubrow/com.microsoft.office.officemobile.OfficeMobileActivity}" drawable="microsoft_office"/>
-	<item component="ComponentInfo{com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMLauncherActivity}" drawable="microsoft_one_note"/>
+	<item component="ComponentInfo{com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMLauncherActivity}" drawable="microsoft_onenote"/>
 	<item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivityEdu}" drawable="microsoft_outlook"/>
 	<item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainCalendarActivity}" drawable="microsoft_outlook"/>
 	<item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.activities.HubActivity}" drawable="microsoft_outlook"/>
@@ -6970,8 +6970,8 @@
 	<item component="ComponentInfo{com.snapchat.android/com.snapchat.android.YellowPinkAlias}" drawable="snapchat"/>
 	<item component="ComponentInfo{com.snapchat.android/com.snapchat.android.deeplink.DeepLinkActivity}" drawable="snapchat"/>
 	<item component="ComponentInfo{com.snapchat.android/com.snapchat.android.thanksgivingleafAlias}" drawable="snapchat"/>
-	<item component="ComponentInfo{com.snapwork.hdfc/com.snapwork.hdfc.SplashActivity}" drawable="bank"/>
-	<item component="ComponentInfo{com.snapwork.hdfc/com.snapwork.hdfc.launcher_d88b5c5194763f71a0b9000b2167d32df77bd19df2fb186232ee9b3ce115458a}" drawable="bank"/>
+	<item component="ComponentInfo{com.snapwork.hdfc/com.snapwork.hdfc.SplashActivity}" drawable="hdfc_bank"/>
+	<item component="ComponentInfo{com.snapwork.hdfc/com.snapwork.hdfc.launcher_d88b5c5194763f71a0b9000b2167d32df77bd19df2fb186232ee9b3ce115458a}" drawable="hdfc_bank"/>
 	<item component="ComponentInfo{com.socialnmobile.dictapps.notepad.color.note/com.socialnmobile.colornote.activity.NoteList}" drawable="memos"/>
 	<item component="ComponentInfo{com.sonos.acr/com.sonos.acr.SonosHomeScreenActivity}" drawable="sonos"/>
 	<item component="ComponentInfo{com.sonos.acr2/com.sonos.passport.ui.launcheractivity.LauncherActivity}" drawable="sonos"/>
@@ -8084,7 +8084,7 @@
 
 
 	<!-- Abstractum -->
-	<item component="ComponentInfo{dev.abstractum.iconpack/dev.abstractum.iconpack.MainActivity}" drawable="abstractum"/>
+	<item component="ComponentInfo{dev.abstractum.iconpack/dev.abstractum.iconpack.MainActivity}" drawable="omega"/>
 
 	<!-- Final 5 missing apps (Abstractum v1.1.0) -->
 	<item component="ComponentInfo{com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity}" drawable="clone_phone"/>
@@ -8102,4 +8102,115 @@
 	<item component="ComponentInfo{com.coloros.phonemanager/com.coloros.phonemanager.FakeActivity}" drawable="phone_manager"/>
 	<item component="ComponentInfo{com.coloros.phonemanager/com.oplus.phonemanager.FakeActivity}" drawable="phone_manager"/>
 
+
+	<!-- OmEgA v1.2.0 essential coverage -->
+	<item component="ComponentInfo{com.aurora.store/com.aurora.store.ComposeActivity}" drawable="aurora_store"/>
+	<item component="ComponentInfo{com.aurora.store/com.aurora.store.MainActivity}" drawable="aurora_store"/>
+	<item component="ComponentInfo{com.aurora.store/com.aurora.store.activity.AuroraActivity}" drawable="aurora_store"/>
+	<item component="ComponentInfo{com.aurora.store/com.aurora.store.ui.single.activity.SplashActivity}" drawable="aurora_store"/>
+	<item component="ComponentInfo{com.aurora.store/com.aurora.store.view.ui.onboarding.OnboardingActivity}" drawable="aurora_store"/>
+	<item component="ComponentInfo{xyz.blueskyweb.app/com.google.android.archive.ReactivateActivity}" drawable="bluesky"/>
+	<item component="ComponentInfo{xyz.blueskyweb.app/xyz.blueskyweb.app.MainActivity}" drawable="bluesky"/>
+	<item component="ComponentInfo{com.google.android.apps.meetings/com.google.android.apps.meetings.splash.SplashActivity}" drawable="google_meet"/>
+	<item component="ComponentInfo{com.jio.media.ondemand/com.google.android.archive.ReactivateActivity}" drawable="jiocinema"/>
+	<item component="ComponentInfo{com.jio.media.ondemand/com.jio.media.mobile.apps.jioondemand.splash.SplashScreenActivity}" drawable="jiocinema"/>
+	<item component="ComponentInfo{com.jio.media.ondemand/com.jio.media.ondemand.view.HomeActivity}" drawable="jiocinema"/>
+	<item component="ComponentInfo{com.jio.media.ondemand/com.razpay.apk.HaipeeKnk}" drawable="jiocinema"/>
+	<item component="ComponentInfo{com.jio.media.ondemand/com.v18.voot.features.home.ui.JVHomeActivity}" drawable="jiocinema"/>
+	<item component="ComponentInfo{com.jio.media.ondemand/com.vega.MainActivity}" drawable="jiocinema"/>
+	<item component="ComponentInfo{com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge/com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.MainActivityDaylight}" drawable="kotak_811"/>
+	<item component="ComponentInfo{com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge/com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.MainActivityHaze}" drawable="kotak_811"/>
+	<item component="ComponentInfo{com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge/com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.MainActivityKotakOld}" drawable="kotak_811"/>
+	<item component="ComponentInfo{com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge/com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.MainActivitySuper811}" drawable="kotak_811"/>
+	<item component="ComponentInfo{com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge/com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.MainActivity}" drawable="kotak_811"/>
+	<item component="ComponentInfo{com.msf.kbank.mobile/com.msf.kbank.mobile.launcher_d5e15a74df3d33e17b26d16a879646bfef34a86881463b2b8442d76af1f6f1f4}" drawable="kotak_811"/>
+	<item component="ComponentInfo{com.msf.kbank.mobile/com.msf.kmb.mobile.init.NewSplashScreen}" drawable="kotak_811"/>
+	<item component="ComponentInfo{org.joinmastodon.android/org.joinmastodon.android.MainActivity}" drawable="mastodon"/>
+	<item component="ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.dittosatellite.impl.DittoWebActivity}" drawable="messages"/>
+	<item component="ComponentInfo{net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.feature.appearance.impl.obfuscation.MainActivityAltBrowser}" drawable="mullvad"/>
+	<item component="ComponentInfo{net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.feature.appearance.impl.obfuscation.MainActivityAltDefault}" drawable="mullvad"/>
+	<item component="ComponentInfo{net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.feature.appearance.impl.obfuscation.MainActivityAltGame}" drawable="mullvad"/>
+	<item component="ComponentInfo{net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.feature.appearance.impl.obfuscation.MainActivityAltNinja}" drawable="mullvad"/>
+	<item component="ComponentInfo{net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.feature.appearance.impl.obfuscation.MainActivityAltNotes}" drawable="mullvad"/>
+	<item component="ComponentInfo{net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.ui.MainActivity}" drawable="mullvad"/>
+	<item component="ComponentInfo{net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.ui.obfuscation.MainActivityAltDefault}" drawable="mullvad"/>
+	<item component="ComponentInfo{net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.ui.obfuscation.MainActivityAltNinja}" drawable="mullvad"/>
+	<item component="ComponentInfo{com.fsn.nykaa/com.fsn.nykaa.SplashScreenActivityV2}" drawable="nykaa"/>
+	<item component="ComponentInfo{com.fsn.nykaa/com.fsn.nykaa.SplashScreenActivity}" drawable="nykaa"/>
+	<item component="ComponentInfo{com.fsn.nykaa/com.fsn.nykaa.default}" drawable="nykaa"/>
+	<item component="ComponentInfo{com.fsn.nykaa/com.fsn.nykaa.firstIcon}" drawable="nykaa"/>
+	<item component="ComponentInfo{md.obsidian/md.obsidian.MainActivity}" drawable="obsidian"/>
+	<item component="ComponentInfo{dev.imranr.obtainium.fdroid/dev.imranr.obtainium.MainActivity}" drawable="obtainium"/>
+	<item component="ComponentInfo{dev.imranr.obtainium/dev.imranr.obtainium.MainActivity}" drawable="obtainium"/>
+	<item component="ComponentInfo{app.revanced.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity}" drawable="revanced"/>
+	<item component="ComponentInfo{app.revanced.android.youtube/com.google.android.youtube.app.honeycomb.ShellHomeActivity}" drawable="revanced"/>
+	<item component="ComponentInfo{app.revanced.android.youtube/com.min.n.MainActivity}" drawable="revanced"/>
+	<item component="ComponentInfo{app.revanced.manager.flutter/app.revanced.manager.MainActivity}" drawable="revanced"/>
+	<item component="ComponentInfo{app.revanced.manager.flutter/app.revanced.manager.flutter.MainActivity}" drawable="revanced"/>
+	<item component="ComponentInfo{app.revanced.android.youtube/app.revanced.android.youtube.morphe_custom_5}" drawable="revanced"/>
+	<item component="ComponentInfo{app.revanced.android.youtube/app.revanced.android.youtube.morphe_original_1}" drawable="revanced"/>
+	<item component="ComponentInfo{app.revanced.android.youtube/app.revanced.android.youtube.revanced_minimal_1}" drawable="revanced"/>
+	<item component="ComponentInfo{app.revanced.android.youtube/app.revanced.android.youtube.revanced_minimal_2}" drawable="revanced"/>
+	<item component="ComponentInfo{app.revanced.android.youtube/app.revanced.android.youtube.revanced_minimal_3}" drawable="revanced"/>
+	<item component="ComponentInfo{app.revanced.android.youtube/app.revanced.android.youtube.revanced_minimal_4}" drawable="revanced"/>
+	<item component="ComponentInfo{app.revanced.android.youtube/app.revanced.android.youtube.revanced_original_1}" drawable="revanced"/>
+	<item component="ComponentInfo{app.revanced.android.youtube/app.revanced.android.youtube.revanced_original_2}" drawable="revanced"/>
+	<item component="ComponentInfo{app.revanced.android.youtube/app.revanced.android.youtube.revanced_original_3}" drawable="revanced"/>
+	<item component="ComponentInfo{app.revanced.android.youtube/app.revanced.android.youtube.revanced_original_4}" drawable="revanced"/>
+	<item component="ComponentInfo{com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity}" drawable="revolut"/>
+	<item component="ComponentInfo{com.sbi.SBIFreedomPlus/com.sbi.SBIFreedomPlus.MainActivity}" drawable="sbi_yono"/>
+	<item component="ComponentInfo{com.sbi.SBIFreedomPlus/com.sbi.SBIFreedomPlus.SBIYonoLite}" drawable="sbi_yono"/>
+	<item component="ComponentInfo{com.sbi.SBIFreedomPlus/com.sbi.SBIFreedomPlus.sbunifiedcug}" drawable="sbi_yono"/>
+	<item component="ComponentInfo{com.sbi.lotusintouch/com.sbi.lotusintouch.MainActivity}" drawable="sbi_yono"/>
+	<item component="ComponentInfo{com.sbi.lotusintouch/com.sbi.yono.MainActivity}" drawable="sbi_yono"/>
+	<item component="ComponentInfo{moe.shizuku.privileged.api/af.shizuku.manager.LauncherAlias}" drawable="shizuku"/>
+	<item component="ComponentInfo{moe.shizuku.privileged.api/moe.shizuku.manager.MainActivity}" drawable="shizuku"/>
+	<item component="ComponentInfo{moe.shizuku.privileged.api/moe.shizuku.manager.flutter.FlutterHostActivity}" drawable="shizuku"/>
+	<item component="ComponentInfo{com.stremio.one/com.google.android.archive.ReactivateActivity}" drawable="stremio"/>
+	<item component="ComponentInfo{com.stremio.one/com.stremio.MainActivity}" drawable="stremio"/>
+	<item component="ComponentInfo{com.stremio.one/com.stremio.android.MainActivity}" drawable="stremio"/>
+	<item component="ComponentInfo{com.stremio.one/com.stremio.tv.MainActivity}" drawable="stremio"/>
+	<item component="ComponentInfo{com.tailscale.ipn/com.tailscale.ipn.IPNActivity}" drawable="tailscale"/>
+	<item component="ComponentInfo{com.tailscale.ipn/com.tailscale.ipn.MainActivity}" drawable="tailscale"/>
+	<item component="ComponentInfo{com.tailscale.ipn/org.gioui.GioActivity}" drawable="tailscale"/>
+	<item component="ComponentInfo{com.instagram.barcelona/com.instagram.barcelona.InternalLauncher}" drawable="threads"/>
+	<item component="ComponentInfo{com.instagram.barcelona/com.instagram.barcelona.mainactivity.BarcelonaActivity}" drawable="threads"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.activity.HomeActivity}" drawable="todoist"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityAmethyst}" drawable="todoist"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityBlack}" drawable="todoist"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityBlueberry}" drawable="todoist"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityClover}" drawable="todoist"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityDark}" drawable="todoist"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityDefault}" drawable="todoist"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityGraphite}" drawable="todoist"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityKale}" drawable="todoist"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightAmethyst}" drawable="todoist"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightBlueberry}" drawable="todoist"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightClover}" drawable="todoist"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightGold}" drawable="todoist"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightGraphite}" drawable="todoist"/>
+	<item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightNoir}" drawable="todoist"/>
+	<item component="ComponentInfo{it.vfsfitvnm.vimusic/it.vfsfitvnm.vimusic.MainActivity}" drawable="vi_music"/>
+	<item component="ComponentInfo{com.vivaldi.browser.snapshot/com.google.android.apps.chrome.Main}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.vivaldi.browser/com.google.android.apps.chrome.Main}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt0}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt10}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt11}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt12}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt13}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt14}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt15}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt16}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt17}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt18}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt19}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt1}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt20}" drawable="vivaldi"/>
+	<item component="ComponentInfo{com.wireguard.android/com.wireguard.android.activity.MainActivity}" drawable="wireguard"/>
+	<item component="ComponentInfo{com.vfs.vimusic/it.vfsfitvnm.vimusic.MainActivity}" drawable="vi_music"/>
+
+	<item component="ComponentInfo{com.commit451.gitlab/com.commit451.gitlab.MainActivity}" drawable="gitlab"/>
+	<item component="ComponentInfo{com.commit451.gitlab/com.commit451.gitlab.activities.GitlabActivity}" drawable="gitlab"/>
+	<item component="ComponentInfo{com.commit451.gitlab/com.commit451.gitlab.activity.GitlabActivity}" drawable="gitlab"/>
+	<item component="ComponentInfo{com.commit451.gitlab/com.commit451.gitlab.activity.LaunchActivity}" drawable="gitlab"/>
 </resources>

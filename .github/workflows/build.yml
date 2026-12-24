@@ -26,33 +26,66 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
-      - name: Build Abstractum APK
+      - name: Configure stable release signing (if secrets are set)
+        id: signing
+        env:
+          KEYSTORE_B64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+          STORE_PASS: ${{ secrets.RELEASE_STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.RELEASE_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ] && [ -n "$STORE_PASS" ] && [ -n "$KEY_ALIAS" ] && [ -n "$KEY_PASS" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/omega-release.jks"
+            echo "RELEASE_STORE_FILE=$RUNNER_TEMP/omega-release.jks" >> "$GITHUB_ENV"
+            echo "RELEASE_STORE_PASSWORD=$STORE_PASS" >> "$GITHUB_ENV"
+            echo "RELEASE_KEY_ALIAS=$KEY_ALIAS" >> "$GITHUB_ENV"
+            echo "RELEASE_KEY_PASSWORD=$KEY_PASS" >> "$GITHUB_ENV"
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+            echo "Using persistent release keystore from GitHub Secrets."
+          else
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::RELEASE_KEYSTORE_BASE64 / signing secrets are not set. Falling back to an ephemeral debug keystore — in-place updates will NOT install over builds signed with a different key until secrets are configured (see scripts/setup_signing.sh)."
+          fi
+
+      - name: Build OmEgA APK
         run: ./gradlew assembleRelease
 
-      - name: Package APK
+      - name: Package APK & SHA-256
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk dist/Abstractum-v1.1.1.apk
+          cp app/build/outputs/apk/release/app-release.apk dist/OmEgA-v1.2.0.apk
+          sha256sum dist/OmEgA-v1.2.0.apk > dist/OmEgA-v1.2.0.apk.sha256
+          cat dist/OmEgA-v1.2.0.apk.sha256
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v7
         with:
-          name: Abstractum-v1.1.1
-          path: dist/Abstractum-v1.1.1.apk
+          name: OmEgA-v1.2.0
+          path: |
+            dist/OmEgA-v1.2.0.apk
+            dist/OmEgA-v1.2.0.apk.sha256
 
       - name: Publish GitHub Release
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v3
         with:
-          tag_name: v1.1.1
-          name: Abstractum v1.1.1
+          tag_name: v1.2.0
+          name: OmEgA v1.2.0
           body: |
-            **Abstractum v1.1.1** — contrast polish & extra Clone Phone / Phone Manager activity mappings!
+            **OmEgA v1.2.0** — evolved identity, improved recognisability, original wallpapers & generic fallback system!
 
-            ### Fixes & Polish
-            - **High-contrast redesign:** `app_manager` (deep emerald/navy + crisp white gear) and `settings` (deep slate-blue disc + crisp white gear) now pop cleanly on **both** light and dark wallpapers
-            - **Google Drive icon refreshed:** Crisp, seamless, unmistakable tri-color Drive triangle (`google_drive`)
-            - **Clone Phone & Phone Manager mappings:** Added 7 extra OnePlus/ColorOS/Realme aliases (`BootActivity`, `coloros.backuprestore`, `coloros.phonemanager`, `realme.backuprestore`) and stripped inline comments from `appfilter.xml` items
-            - **682 uniformly balanced icons** (`192×192 RGBA`) with bundled in-app hero banner & drawer collage
-          files: dist/Abstractum-v1.1.1.apk
+            ### What's New
+            - **Identity Evolution:** Rebranded from Abstractum to **OmEgA** (`OmEgA-ChAoS/OmEgA`) while preserving package ID `dev.abstractum.iconpack` (`versionCode = 4`)
+            - **724 Uniform Icons (+42 new):**
+              - 25 new essential apps (`threads`, `bluesky`, `mastodon`, `google_meet`, `google_pay`, `hdfc_bank`, `sbi_yono`, `kotak_811`, `revolut`, `nykaa`, `vi_music`, `jiocinema`, `stremio`, `revanced`, `obsidian`, `todoist`, `microsoft_onenote`, `vivaldi`, `gitlab`, `shizuku`, `obtainium`, `aurora_store`, `tailscale`, `wireguard`, `mullvad`)
+              - 16 consistent generic/category fallback icons (`generic_app`, `generic_social`, `generic_browser`, `generic_music`, `generic_video`, `generic_camera`, `generic_gallery`, `generic_files`, `generic_finance`, `generic_shopping`, `generic_productivity`, `generic_chat`, `generic_email`, `generic_game`, `generic_tool`, `generic_system`)
+              - Dedicated `omega` brand icon
+            - **Improved Recognisability:** Sharpened `instagram`, `vivi_music`, `twitter` (X), `amazon_prime_video`, `hotstar`, and `snapchat` in the signature geometric + crisp monoline style with strong light/dark contrast
+            - **8 Original Blurred Gradient Wallpapers:** Dark, cool blue/purple, warm orange/pink, and neutral tones (`1080×2400`) with preview, apply, and download inside the app
+            - **Functional Categories & High-Quality Previews:** Reorganized `drawable.xml` into 10 app-purpose categories with icon counts and an `All` tab
+            - **Original vs. Themed Reference:** Long-press the OmEgA icon → **Compare Icons** to view installed apps' original icons side-by-side with OmEgA icons and generic fallbacks (zero copyrighted app icons bundled)
+            - **Licensing & Signing:** Added `THIRD_PARTY_LICENSES.md`, trademark disclaimer, `scripts/setup_signing.sh`, and GitHub Secrets signing support for persistent in-place updates
+          files: |
+            dist/OmEgA-v1.2.0.apk
+            dist/OmEgA-v1.2.0.apk.sha256
           overwrite_files: true

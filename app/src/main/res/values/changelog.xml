@@ -2,9 +2,12 @@
 <resources>
     <string name="changelog_date">December 2026</string>
     <string-array name="changelog">
-        <item><b>Abstractum v1.1.1</b> — contrast polish &amp; activity alias fixes</item>
-        <item>Redesigned App Manager &amp; Settings with crisp high-contrast dark slate/emerald fills</item>
-        <item>Upgraded Google Drive to a clean, unmistakable tri-color triangle</item>
-        <item>Added 7 extra Clone Phone &amp; Phone Manager aliases and cleaned appfilter.xml</item>
+        <item><b>OmEgA v1.2.0</b> — evolved identity, wallpapers &amp; broader coverage</item>
+        <item>Expanded library to <b>724 icons</b> (+25 essentials, +16 generic category fallbacks, +OmEgA brand mark)</item>
+        <item>Improved recognisability of Instagram, Vi/Vivi Music, X/Twitter, Prime Video, Hotstar &amp; Snapchat</item>
+        <item>Added <b>8 original blurred gradient wallpapers</b> with preview, apply &amp; save support</item>
+        <item>Reorganized icon catalogue into functional categories (Social, Google, Media, Banking, Shopping, Productivity, Browsers &amp; Privacy, System)</item>
+        <item>Added <b>Compare Icons</b> launcher shortcut for side-by-side Original vs. Themed icon preview</item>
+        <item>Added THIRD_PARTY_LICENSES.md, trademark disclaimer &amp; stable CI signing secret support</item>
     </string-array>
 </resources>

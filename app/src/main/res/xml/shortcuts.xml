@@ -49,4 +49,16 @@
         </intent>
         <categories android:name="android.shortcut.conversation" />
     </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_apply"
+        android:shortcutId="nav_compare"
+        android:shortcutShortLabel="@string/shortcut_compare">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="dev.abstractum.iconpack.CompareIconsActivity"
+            android:targetPackage="dev.abstractum.iconpack" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
 </shortcuts>

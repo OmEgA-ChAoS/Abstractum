@@ -1,14 +1,20 @@
-Abstractum
+OmEgA
 Copyright 2026 OmEgA-ChAoS
 
-This product includes software and artwork licensed under the Apache License, Version 2.0:
+This product includes software, mappings, and base artwork licensed under the Apache License, Version 2.0:
 
 - Base icon pack structure and select base icon artwork derived from Appstract
   (https://github.com/mirrorkeydev/Appstract and https://github.com/yangchoo/Appstract),
   Copyright Melanie Gutzmann, Yang Choo, and contributors — Apache License 2.0.
 - Android dashboard powered by CandyBar FOSS
   (https://github.com/Donnnno/candybar-foss) — Apache License 2.0.
-- Activity mappings supplemented using Lawnicons
-  (https://github.com/LawnchairLauncher/lawnicons) — Apache License 2.0.
+- Activity component mappings supplemented using Lawnicons
+  (https://github.com/LawnchairLauncher/lawnicons) — Apache License 2.0
+  and Arcticons (https://github.com/Arcticons-Team/Arcticons) — GPL-3.0 (referenced strictly for public Android ComponentInfo package/activity mapping names; no Arcticons SVG/PNG artwork is bundled).
 
-See LICENSE.md for the full Apache License 2.0 text.
+All OmEgA original icons, redesigned icons, generic fallback icons, hero/drawer banners,
+launcher artwork, and blurred gradient wallpapers created for this repository are licensed
+under the Apache License, Version 2.0.
+
+See LICENSE.md for the full Apache License 2.0 text and THIRD_PARTY_LICENSES.md for the
+complete asset and dependency audit.

@@ -160,6 +160,12 @@
             </intent-filter>
         </activity>
 
+        <activity
+            android:name=".CompareIconsActivity"
+            android:exported="true"
+            android:label="Compare Icons"
+            android:theme="@style/Theme.AppCompat.NoActionBar" />
+
         <provider
             android:name=".services.MuzeiService"
             android:authorities="${applicationId}.ArtProvider"
