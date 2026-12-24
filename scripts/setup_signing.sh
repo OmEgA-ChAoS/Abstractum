@@ -5,12 +5,12 @@ set -euo pipefail
 # and configure GitHub Actions secrets for seamless in-place updates.
 # NEVER commit *.jks or *.keystore files to the repository!
 
-REPO="${1:-OmEgA-ChAoS/OmEgA}"
-KEYSTORE_PATH="${HOME}/.android/omega-release.jks"
-ALIAS="omega"
+REPO="${1:-OmEgA-ChAoS/Abstractum}"
+KEYSTORE_PATH="${HOME}/.android/abstractum-release.jks"
+ALIAS="abstractum"
 
 cat <<EOF
-=== OmEgA Persistent Release Signing Setup ===
+=== Abstractum Persistent Release Signing Setup ===
 
 Android requires every update to the same package (dev.abstractum.iconpack)
 to be signed with the EXACT SAME keystore.
@@ -27,7 +27,7 @@ to be signed with the EXACT SAME keystore.
    gh secret set RELEASE_STORE_PASSWORD -R "${REPO}"
    gh secret set RELEASE_KEY_PASSWORD -R "${REPO}"
 
-3. Trigger a push to main (or re-run Build & Release). The workflow will detect
-   the secrets automatically and sign every future release with your stable key.
+3. Re-run Build & Release on main. The workflow will sign every future release
+   with your persistent key and publish Abstractum-v1.2.1.apk cleanly.
 
 EOF

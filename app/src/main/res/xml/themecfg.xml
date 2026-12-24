@@ -3,10 +3,10 @@
     <version>1</version>
 
     <pkgName>dev.abstractum.iconpack</pkgName>
-    <themeName>OmEgA</themeName>
+    <themeName>Abstractum</themeName>
     <themeInfo>Minimal geometric icons, uniformly balanced with curated wallpapers.</themeInfo>
     <preview
-        img1="omega_hero"
-        img2="omega_drawer" />
+        img1="abstractum_hero"
+        img2="abstractum_drawer" />
 
 </theme>

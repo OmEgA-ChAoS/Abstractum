@@ -8084,7 +8084,7 @@
 
 
 	<!-- Abstractum -->
-	<item component="ComponentInfo{dev.abstractum.iconpack/dev.abstractum.iconpack.MainActivity}" drawable="omega"/>
+	<item component="ComponentInfo{dev.abstractum.iconpack/dev.abstractum.iconpack.MainActivity}" drawable="abstractum"/>
 
 	<!-- Final 5 missing apps (Abstractum v1.1.0) -->
 	<item component="ComponentInfo{com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity}" drawable="clone_phone"/>
@@ -8103,7 +8103,7 @@
 	<item component="ComponentInfo{com.coloros.phonemanager/com.oplus.phonemanager.FakeActivity}" drawable="phone_manager"/>
 
 
-	<!-- OmEgA v1.2.0 essential coverage -->
+	<!-- Abstractum v1.2.0 essential coverage -->
 	<item component="ComponentInfo{com.aurora.store/com.aurora.store.ComposeActivity}" drawable="aurora_store"/>
 	<item component="ComponentInfo{com.aurora.store/com.aurora.store.MainActivity}" drawable="aurora_store"/>
 	<item component="ComponentInfo{com.aurora.store/com.aurora.store.activity.AuroraActivity}" drawable="aurora_store"/>

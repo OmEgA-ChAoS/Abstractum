@@ -41,7 +41,7 @@ import java.util.Map;
  *
  * Retrieves original application icons dynamically from Android PackageManager
  * (never bundles third-party copyrighted icons) and displays them side-by-side
- * with the mapped OmEgA themed icon or generic fallback status.
+ * with the mapped Abstractum themed icon or generic fallback status.
  */
 public class CompareIconsActivity extends AppCompatActivity {
 
@@ -94,7 +94,7 @@ public class CompareIconsActivity extends AppCompatActivity {
         header.setBackgroundColor(Color.parseColor("#171923"));
 
         TextView title = new TextView(this);
-        title.setText("OmEgA \u2022 Original vs. Themed");
+        title.setText("Abstractum \u2022 Original vs. Themed");
         title.setTextColor(Color.parseColor("#F4F5FB"));
         title.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
         title.setTypeface(Typeface.DEFAULT_BOLD);
@@ -167,7 +167,7 @@ public class CompareIconsActivity extends AppCompatActivity {
         cols.setPadding(dp(16), dp(4), dp(16), dp(6));
         TextView hApp = makeColHeader("App", Gravity.START);
         TextView hOrig = makeColHeader("Original", Gravity.CENTER);
-        TextView hTheme = makeColHeader("OmEgA", Gravity.CENTER);
+        TextView hTheme = makeColHeader("Abstractum", Gravity.CENTER);
         cols.addView(hApp, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
         cols.addView(hOrig, new LinearLayout.LayoutParams(dp(64), ViewGroup.LayoutParams.WRAP_CONTENT));
         cols.addView(hTheme, new LinearLayout.LayoutParams(dp(64), ViewGroup.LayoutParams.WRAP_CONTENT));

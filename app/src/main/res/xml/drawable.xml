@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <version>1</version>
-    <category title="OmEgA &amp; Generic" />
+    <category title="Abstractum &amp; Generic" />
     <item drawable="abstractum" />
     <item drawable="generic_app" />
     <item drawable="generic_bank_eu" />
@@ -28,7 +28,6 @@
     <item drawable="generic_wifi_1" />
     <item drawable="generic_wifi_2" />
     <item drawable="generic_wifi_3" />
-    <item drawable="omega" />
     <category title="Google" />
     <item drawable="allo" />
     <item drawable="android_pay" />

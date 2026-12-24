@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
 
-    <string name="app_name">OmEgA</string>
+    <string name="app_name">Abstractum</string>
 
-    <string name="theme_title">OmEgA</string>
-    <string name="theme_name">OmEgA</string>
+    <string name="theme_title">Abstractum</string>
+    <string name="theme_name">Abstractum</string>
 
     <string name="theme_author">OmEgA-ChAoS</string>
     <string name="developer_name">OmEgA-ChAoS</string>
     <string name="developerName">OmEgA-ChAoS</string>
     <string name="authorName">OmEgA-ChAoS</string>
 
-    <string name="authorLink">https://github.com/OmEgA-ChAoS/OmEgA</string>
-    <string name="developer_link">https://github.com/OmEgA-ChAoS/OmEgA</string>
+    <string name="authorLink">https://github.com/OmEgA-ChAoS/Abstractum</string>
+    <string name="developer_link">https://github.com/OmEgA-ChAoS/Abstractum</string>
 
     <string name="theme_description">Minimal geometric icons, uniformly balanced with curated wallpapers.</string>
     <string name="theme_info">Minimal geometric icons, uniformly balanced with curated wallpapers.</string>
     <string name="theme_ad_msg">Minimal geometric icons, uniformly balanced with curated wallpapers.</string>
 
-    <string name="theme_feature">omega_hero</string>
-    <string name="theme_preview1">omega_hero</string>
-    <string name="theme_preview2">omega_drawer</string>
+    <string name="theme_feature">abstractum_hero</string>
+    <string name="theme_preview1">abstractum_hero</string>
+    <string name="theme_preview2">abstractum_drawer</string>
 
     <string name="iconpack">dev.abstractum.iconpack</string>
 

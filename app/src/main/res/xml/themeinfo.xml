@@ -2,12 +2,12 @@
 <themeInfo>
 
     <packageName>dev.abstractum.iconpack</packageName>
-    <versionName>1.2.0</versionName>
-    <versionCode>4</versionCode>
-    <themeName>OmEgA</themeName>
+    <versionName>1.2.1</versionName>
+    <versionCode>5</versionCode>
+    <themeName>Abstractum</themeName>
 
     <themePointColor>#9B8AFF</themePointColor>
-    <themePreview img1="omega_hero" />
-    <preview img1="omega_hero" />
+    <themePreview img1="abstractum_hero" />
+    <preview img1="abstractum_hero" />
 
 </themeInfo>

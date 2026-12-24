@@ -35,8 +35,8 @@ jobs:
           KEY_PASS: ${{ secrets.RELEASE_KEY_PASSWORD }}
         run: |
           if [ -n "$KEYSTORE_B64" ] && [ -n "$STORE_PASS" ] && [ -n "$KEY_ALIAS" ] && [ -n "$KEY_PASS" ]; then
-            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/omega-release.jks"
-            echo "RELEASE_STORE_FILE=$RUNNER_TEMP/omega-release.jks" >> "$GITHUB_ENV"
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/abstractum-release.jks"
+            echo "RELEASE_STORE_FILE=$RUNNER_TEMP/abstractum-release.jks" >> "$GITHUB_ENV"
             echo "RELEASE_STORE_PASSWORD=$STORE_PASS" >> "$GITHUB_ENV"
             echo "RELEASE_KEY_ALIAS=$KEY_ALIAS" >> "$GITHUB_ENV"
             echo "RELEASE_KEY_PASSWORD=$KEY_PASS" >> "$GITHUB_ENV"
@@ -44,48 +44,48 @@ jobs:
             echo "Using persistent release keystore from GitHub Secrets."
           else
             echo "signed=false" >> "$GITHUB_OUTPUT"
-            echo "::warning::RELEASE_KEYSTORE_BASE64 / signing secrets are not set. Falling back to an ephemeral debug keystore — in-place updates will NOT install over builds signed with a different key until secrets are configured (see scripts/setup_signing.sh)."
+            echo "::warning::RELEASE_KEYSTORE_BASE64 / signing secrets are NOT set. Building verification APK with an ephemeral debug key and SKIPPING GitHub Release publication to prevent releasing an incompatible update key."
           fi
 
-      - name: Build OmEgA APK
+      - name: Build Abstractum APK
         run: ./gradlew assembleRelease
 
       - name: Package APK & SHA-256
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk dist/OmEgA-v1.2.0.apk
-          sha256sum dist/OmEgA-v1.2.0.apk > dist/OmEgA-v1.2.0.apk.sha256
-          cat dist/OmEgA-v1.2.0.apk.sha256
+          cp app/build/outputs/apk/release/app-release.apk dist/Abstractum-v1.2.1.apk
+          sha256sum dist/Abstractum-v1.2.1.apk > dist/Abstractum-v1.2.1.apk.sha256
+          cat dist/Abstractum-v1.2.1.apk.sha256
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v7
         with:
-          name: OmEgA-v1.2.0
+          name: Abstractum-v1.2.1
           path: |
-            dist/OmEgA-v1.2.0.apk
-            dist/OmEgA-v1.2.0.apk.sha256
+            dist/Abstractum-v1.2.1.apk
+            dist/Abstractum-v1.2.1.apk.sha256
 
-      - name: Publish GitHub Release
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+      - name: Publish GitHub Release (persistent signing required)
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && steps.signing.outputs.signed == 'true'
         uses: softprops/action-gh-release@v3
         with:
-          tag_name: v1.2.0
-          name: OmEgA v1.2.0
+          tag_name: v1.2.1
+          name: Abstractum v1.2.1
           body: |
-            **OmEgA v1.2.0** — evolved identity, improved recognisability, original wallpapers & generic fallback system!
+            **Abstractum v1.2.1** — restores **Abstractum** application branding while keeping every icon, wallpaper, and dashboard improvement!
 
-            ### What's New
-            - **Identity Evolution:** Rebranded from Abstractum to **OmEgA** (`OmEgA-ChAoS/OmEgA`) while preserving package ID `dev.abstractum.iconpack` (`versionCode = 4`)
-            - **724 Uniform Icons (+42 new):**
-              - 25 new essential apps (`threads`, `bluesky`, `mastodon`, `google_meet`, `google_pay`, `hdfc_bank`, `sbi_yono`, `kotak_811`, `revolut`, `nykaa`, `vi_music`, `jiocinema`, `stremio`, `revanced`, `obsidian`, `todoist`, `microsoft_onenote`, `vivaldi`, `gitlab`, `shizuku`, `obtainium`, `aurora_store`, `tailscale`, `wireguard`, `mullvad`)
-              - 16 consistent generic/category fallback icons (`generic_app`, `generic_social`, `generic_browser`, `generic_music`, `generic_video`, `generic_camera`, `generic_gallery`, `generic_files`, `generic_finance`, `generic_shopping`, `generic_productivity`, `generic_chat`, `generic_email`, `generic_game`, `generic_tool`, `generic_system`)
-              - Dedicated `omega` brand icon
-            - **Improved Recognisability:** Sharpened `instagram`, `vivi_music`, `twitter` (X), `amazon_prime_video`, `hotstar`, and `snapchat` in the signature geometric + crisp monoline style with strong light/dark contrast
-            - **8 Original Blurred Gradient Wallpapers:** Dark, cool blue/purple, warm orange/pink, and neutral tones (`1080×2400`) with preview, apply, and download inside the app
-            - **Functional Categories & High-Quality Previews:** Reorganized `drawable.xml` into 10 app-purpose categories with icon counts and an `All` tab
-            - **Original vs. Themed Reference:** Long-press the OmEgA icon → **Compare Icons** to view installed apps' original icons side-by-side with OmEgA icons and generic fallbacks (zero copyrighted app icons bundled)
-            - **Licensing & Signing:** Added `THIRD_PARTY_LICENSES.md`, trademark disclaimer, `scripts/setup_signing.sh`, and GitHub Secrets signing support for persistent in-place updates
+            ### Branding Correction
+            - Restored **Abstractum** app name, launcher icon, splash screen, hero banner, drawer header, about section, and metadata (correcting the mistaken `OmEgA` app branding in `v1.2.0`)
+            - Repository restored to `OmEgA-ChAoS/Abstractum` (`OmEgA-ChAoS` remains the GitHub username only)
+            - Package ID preserved: `dev.abstractum.iconpack` (`versionCode = 5`)
+
+            ### Preserved Improvements (from v1.2.0)
+            - **723 uniformly balanced icons** (`192×192 RGBA`) including 25 new essential apps and 16 generic category fallback icons
+            - **6 recognisability upgrades:** `instagram`, `vivi_music`, `twitter` (`X`), `amazon_prime_video`, `hotstar`, and `snapchat`
+            - **8 original blurred gradient wallpapers** (`1080×2400`) updated to load from `OmEgA-ChAoS/Abstractum`
+            - **10 functional icon categories**, **Compare Icons** (Original vs. Themed) launcher shortcut, `THIRD_PARTY_LICENSES.md`, and trademark disclaimer
+            - Signed with the persistent release keystore configured in GitHub Secrets
           files: |
-            dist/OmEgA-v1.2.0.apk
-            dist/OmEgA-v1.2.0.apk.sha256
-          overwrite_files: true
+            dist/Abstractum-v1.2.1.apk
+            dist/Abstractum-v1.2.1.apk.sha256
+          overwrite_files: false

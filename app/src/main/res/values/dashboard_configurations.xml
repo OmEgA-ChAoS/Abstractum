@@ -3,28 +3,28 @@
 
     <bool name="use_dark_theme">true</bool>
 
-    <string name="muzei_art_source_name">OmEgA</string>
-    <string name="muzei_art_source_desc">OmEgA</string>
+    <string name="muzei_art_source_name">Abstractum</string>
+    <string name="muzei_art_source_desc">Abstractum</string>
     <color name="muzei_color">#9B8AFF</color>
 
-    <string name="home_title">OmEgA</string>
-    <string name="home_image">omega_hero</string>
+    <string name="home_title">Abstractum</string>
+    <string name="home_image">abstractum_hero</string>
     <string name="home_image_style">card_landscape</string>
     <string name="home_description">
         <![CDATA[
             Minimal geometric icons with recognisable silhouettes, uniformly balanced across light and dark setups.<br/><br/>
-            Long-press the OmEgA launcher icon and choose <b>Compare Icons</b> to view original installed icons side-by-side with OmEgA themed icons and generic fallbacks.
+            Long-press the Abstractum launcher icon and choose <b>Compare Icons</b> to view original installed icons side-by-side with Abstractum themed icons and generic fallbacks.
         ]]>
     </string>
 
     <string name="rate_and_review_link"></string>
-    <string name="share_link">https://github.com/OmEgA-ChAoS/OmEgA</string>
+    <string name="share_link">https://github.com/OmEgA-ChAoS/Abstractum</string>
     <bool name="enable_check_update">false</bool>
     <string name="google_play_dev"></string>
     <bool name="use_flat_card">true</bool>
 
-    <string name="navigation_view_header">omega_drawer</string>
-    <string name="navigation_view_header_title">OmEgA</string>
+    <string name="navigation_view_header">abstractum_drawer</string>
+    <string name="navigation_view_header_title">Abstractum</string>
 
     <bool name="enable_apply">true</bool>
     <bool name="enable_icons_sort">true</bool>
@@ -42,25 +42,25 @@
 
     <string name="regular_request_method">email</string>
     <string name="premium_request_method"></string>
-    <string name="regular_request_email">omega-icons@localhost</string>
+    <string name="regular_request_email">abstractum@localhost</string>
     <string name="premium_request_email"></string>
-    <string name="regular_request_email_subject">Icon Request OmEgA</string>
+    <string name="regular_request_email_subject">Icon Request Abstractum</string>
     <string name="premium_request_email_subject"></string>
     <string name="regular_request_arctic_api_key"></string>
     <string name="premium_request_arctic_api_key"></string>
 
-    <string name="wallpaper_json">https://raw.githubusercontent.com/OmEgA-ChAoS/OmEgA/main/wallpapers/wallpapers.json</string>
+    <string name="wallpaper_json">https://raw.githubusercontent.com/OmEgA-ChAoS/Abstractum/main/wallpapers/wallpapers.json</string>
     <bool name="enable_wallpaper_download">true</bool>
     <bool name="wallpaper_show_name_author">true</bool>
     <string name="wallpaper_grid_preview_style">portrait</string>
 
-    <string name="about_image">omega_drawer</string>
-    <string name="about_profile_image">omega_about</string>
-    <string name="about_title">OmEgA</string>
+    <string name="about_image">abstractum_drawer</string>
+    <string name="about_profile_image">abstractum_about</string>
+    <string name="about_title">Abstractum</string>
     <string name="about_desc">
         <![CDATA[
-        <b>OmEgA</b> is a minimal geometric Android icon pack with
-        <b>724</b> uniformly balanced icons (including 16 category fallback icons),
+        <b>Abstractum</b> is a minimal geometric Android icon pack with
+        <b>723</b> uniformly balanced icons (including 16 category fallback icons),
         <b>8</b> original blurred gradient wallpapers, and unlimited icon requests.<br/><br/>
         <b>Launcher note:</b> Third-party icon packs cannot replace Android notification icons (controlled by System UI). On OnePlus / OxygenOS stock launchers, re-apply or edit cached OEM icons manually if an updated icon does not appear immediately.<br/><br/>
         <b>Credits &amp; Licences:</b> Licensed under Apache 2.0. Dashboard powered by
@@ -68,11 +68,11 @@
         select base artwork derived from
         <a href="https://github.com/mirrorkeydev/Appstract">Appstract</a>
         (&copy; Melanie Gutzmann &amp; contributors, Apache 2.0). See <code>THIRD_PARTY_LICENSES.md</code> in the repository.<br/><br/>
-        <b>Disclaimer:</b> OmEgA is an independent fan/personal project and is not affiliated with, endorsed by, or sponsored by Google, Meta, Instagram, Microsoft, or any other application developer. App names and trademarks belong to their respective owners and are used solely for identification and launcher mapping compatibility.
+        <b>Disclaimer:</b> Abstractum is an independent personal project and is not affiliated with, endorsed by, or sponsored by Google, Meta, Instagram, Microsoft, or any other application developer. App names and trademarks belong to their respective owners and are used solely for identification and launcher mapping compatibility.
         ]]>
     </string>
     <string-array name="about_social_links">
-        <item>https://github.com/OmEgA-ChAoS/OmEgA</item>
+        <item>https://github.com/OmEgA-ChAoS/Abstractum</item>
     </string-array>
     <bool name="show_contributors_dialog">false</bool>
     <string name="privacy_policy_link"></string>

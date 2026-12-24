@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Maintainable icon addition & validation helper for OmEgA.
+"""Maintainable icon addition & validation helper for Abstractum.
 
 Usage:
   python3 scripts/add_icon.py path/to/icon.svg [--dark path/to/icon_dark.svg] [--size 162]

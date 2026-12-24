@@ -2,12 +2,11 @@
 <resources>
     <string name="changelog_date">December 2026</string>
     <string-array name="changelog">
-        <item><b>OmEgA v1.2.0</b> — evolved identity, wallpapers &amp; broader coverage</item>
-        <item>Expanded library to <b>724 icons</b> (+25 essentials, +16 generic category fallbacks, +OmEgA brand mark)</item>
-        <item>Improved recognisability of Instagram, Vi/Vivi Music, X/Twitter, Prime Video, Hotstar &amp; Snapchat</item>
-        <item>Added <b>8 original blurred gradient wallpapers</b> with preview, apply &amp; save support</item>
-        <item>Reorganized icon catalogue into functional categories (Social, Google, Media, Banking, Shopping, Productivity, Browsers &amp; Privacy, System)</item>
-        <item>Added <b>Compare Icons</b> launcher shortcut for side-by-side Original vs. Themed icon preview</item>
-        <item>Added THIRD_PARTY_LICENSES.md, trademark disclaimer &amp; stable CI signing secret support</item>
+        <item><b>Abstractum v1.2.1</b> — restored Abstractum branding while keeping all v1.2.0 improvements</item>
+        <item>Restored Abstractum app name, launcher icon, splash screen, hero banner, drawer header, and metadata</item>
+        <item>Kept all <b>723 uniform icons</b> (+25 essentials, +16 generic category fallbacks, and 6 recognisability upgrades)</item>
+        <item>Kept all <b>8 original blurred gradient wallpapers</b>, now pointing to <code>OmEgA-ChAoS/Abstractum</code></item>
+        <item>Kept functional icon categories and <b>Compare Icons</b> launcher shortcut (Original vs. Themed)</item>
+        <item>Updated documentation, licence audit, and persistent signing workflow for safe in-place updates</item>
     </string-array>
 </resources>
